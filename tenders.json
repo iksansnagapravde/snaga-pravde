@@ -1,6 +1,17 @@
 [
   {
     "winner": null,
+    "accepted": 662970.0,
+    "lowest": 11202.0,
+    "difference": 651768.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 100725925,
+    "file": "documents/100725925_Odluka o dodeli ugovora.docx"
+  },
+  {
+    "winner": null,
     "accepted": 1236000.0,
     "lowest": 1030.0,
     "difference": 1234970.0,
