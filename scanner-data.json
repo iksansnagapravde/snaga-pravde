@@ -407,6 +407,20 @@
       "priority": 66
     },
     {
+      "id": "https-radar-nova-rs-misljenja-flaneristika-lazar-dzamic-4-",
+      "title": "Da li će biti hrabrosti i novih obrazaca koji nas izvlače iz smrtonosnih mitova",
+      "url": "https://radar.nova.rs/misljenja/flaneristika-lazar-dzamic-4/",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T23:03:00+00:00",
+      "time": "23:03",
+      "source": "Radar",
+      "category": "Људска права",
+      "summary": "",
+      "breaking": false,
+      "alert": true,
+      "priority": 60
+    },
+    {
       "id": "rs-planeta-10175959-grcka-zamenik-ministra-ostavka-korupcija",
       "title": "ZBOG OPTUŽBI ZA KORUPCIJU POTRESA SE GRČKA VLADA: Zamenik ministra podneo ostavku zbog poslova dodeljenih firmi njegove braće",
       "url": "https://www.kurir.rs/planeta/10175959/grcka-zamenik-ministra-ostavka-korupcija",
@@ -685,20 +699,6 @@
       "breaking": false,
       "alert": false,
       "priority": 25
-    },
-    {
-      "id": "evropa-org-a-milan-radoicic-uvid-kosovo-srbija-33906540-html",
-      "title": "Ko sve traži, a ko je štitio Milana Radoičića?",
-      "url": "https://www.slobodnaevropa.org/a/milan-radoicic-uvid-kosovo-srbija/33906540.html",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T09:25:10+00:00",
-      "time": "09:25",
-      "source": "RSE Balkan",
-      "category": "Криминал",
-      "summary": "",
-      "breaking": false,
-      "alert": false,
-      "priority": 24
     }
   ],
   "all_sources": [
