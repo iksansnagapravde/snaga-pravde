@@ -1,24 +1,101 @@
 [
   {
-    "winner": null,
-    "accepted": 1444500.0,
-    "lowest": 11202.0,
-    "difference": 1433298.0,
+    "winner": "RSD Ugovor se dodeljuje pr",
+    "accepted": 500000.0,
+    "lowest": 5210.0,
+    "difference": 494790.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 101492932,
-    "file": "documents/101492932_Odluka o dodeli.docx"
+    "id": 111945993,
+    "file": "documents/111945993_Odluka o dodeli ugovora.pdf"
+  },
+  {
+    "winner": "RADUN AVIA DOO",
+    "accepted": 2000000.0,
+    "lowest": 3211.0,
+    "difference": 1996789.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 100731198,
+    "file": "documents/100731198_Odluka o dodeli ugovora-1-06-Gorivo.pdf"
   },
   {
     "winner": null,
-    "accepted": 1444500.0,
-    "lowest": 11202.0,
-    "difference": 1433298.0,
+    "accepted": 6058500.0,
+    "lowest": 6110.0,
+    "difference": 6052390.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 105249896,
-    "file": "documents/105249896_Odluka o dodeli.docx"
+    "id": 100000563,
+    "file": "documents/100000563_Odluka o dodeli ugovora.docx"
+  },
+  {
+    "winner": "RSD Ugovor se dodeljuje pr",
+    "accepted": 7500000.0,
+    "lowest": 10110.0,
+    "difference": 7489890.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 100137937,
+    "file": "documents/100137937_Odluka o dodeli ugovora jn D-50-26.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 99000000.0,
+    "lowest": 6590.0,
+    "difference": 98993410.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 107240884,
+    "file": "documents/107240884_Odl. o dodeli+Izvestaj OP 39-2026, partija 2.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 18000000.0,
+    "lowest": 11120.0,
+    "difference": 17988880.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 103605787,
+    "file": "documents/103605787_Odluka o dodeli ugovora.docx"
+  },
+  {
+    "winner": null,
+    "accepted": 9348000.0,
+    "lowest": 1984.0,
+    "difference": 9346016.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 103985030,
+    "file": "documents/103985030_ODluka o dodeli ugovora.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 11202.0,
+    "lowest": 2202.0,
+    "difference": 9000.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 100426309,
+    "file": "documents/100426309_1325 O-181.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 11202.0,
+    "lowest": 2202.0,
+    "difference": 9000.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 106723345,
+    "file": "documents/106723345_1327 O-181.pdf"
   }
 ]
