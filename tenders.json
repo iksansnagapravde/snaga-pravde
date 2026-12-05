@@ -1,6 +1,50 @@
 [
   {
     "winner": null,
+    "accepted": 12202.0,
+    "lowest": 4110.0,
+    "difference": 8092.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 100052572,
+    "file": "documents/100052572_Odluka o dodeli.docx"
+  },
+  {
+    "winner": null,
+    "accepted": 12202.0,
+    "lowest": 4110.0,
+    "difference": 8092.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 100579471,
+    "file": "documents/100579471_Odluka o dodeli.docx"
+  },
+  {
+    "winner": null,
+    "accepted": 12202.0,
+    "lowest": 4110.0,
+    "difference": 8092.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 107392312,
+    "file": "documents/107392312_Odluka o dodeli.docx"
+  },
+  {
+    "winner": null,
+    "accepted": 12202.0,
+    "lowest": 4110.0,
+    "difference": 8092.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 101547957,
+    "file": "documents/101547957_Odluka o dodeli.docx"
+  },
+  {
+    "winner": null,
     "accepted": 266875.2,
     "lowest": 11202.0,
     "difference": 255673.2,
@@ -53,49 +97,5 @@
     "rejection_reasons": [],
     "id": 104646704,
     "file": "documents/104646704_359 O-95.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 26700.0,
-    "lowest": 10202.0,
-    "difference": 16498.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 109416131,
-    "file": "documents/109416131_360 O-95.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 8927602.8,
-    "lowest": 11202.0,
-    "difference": 8916400.8,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 109330595,
-    "file": "documents/109330595_Odluka o dodeli_001784.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 4426608.78,
-    "lowest": 4024.18,
-    "difference": 4422584.600000001,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 100118943,
-    "file": "documents/100118943_Odluka o dodeli ugovora JN 147-2026.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 2498400.0,
-    "lowest": 1202.0,
-    "difference": 2497198.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 109923866,
-    "file": "documents/109923866_odluka 191-25-4-2026-1-4.pdf"
   }
 ]
