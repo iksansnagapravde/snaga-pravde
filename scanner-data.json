@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "id": "-hitno-da-reaguje-povodom-mitrovicevih-paravojnih-formacija-",
-      "title": "Parandilović: Tužilaštvo hitno da reaguje povodom Mitrovićevih paravojnih formacija",
-      "url": "https://www.danas.rs/vesti/drustvo/parandilovic-tuzilastvo-hitno-da-reaguje-povodom-mitrovicevih-paravojnih-formacija/",
-      "date": "2026-12-06",
-      "datetime": "2026-12-06T16:29:50+00:00",
-      "time": "16:29",
-      "source": "Danas",
-      "category": "Тужилаштво",
-      "summary": "",
-      "breaking": true,
-      "alert": true,
-      "priority": 166
-    },
-    {
       "id": "dnaevropa-org-a-vucic-srbija-vlast-sns-partija-33913898-html",
       "title": "Može li se Vučić vratiti na vlast?",
       "url": "https://www.slobodnaevropa.org/a/vucic-srbija-vlast-sns-partija/33913898.html",
@@ -27,20 +13,6 @@
       "breaking": false,
       "alert": true,
       "priority": 104
-    },
-    {
-      "id": "kovodstva-jugoslovenske-kinoteke-i-hitno-institucionalno-res",
-      "title": "Strukovna udruženja zahtevaju ostavke rukovodstva Jugoslovenske kinoteke i hitno institucionalno rešavanje krize",
-      "url": "https://www.kurir.rs/zabava/kultura/10183546/strukovna-udruzenja-zahtevaju-ostavke-rukovodstva-jugoslovenske-kinoteke-i-hitno-institucionalno-res",
-      "date": "2026-12-06",
-      "datetime": "2026-12-06T16:17:19+00:00",
-      "time": "16:17",
-      "source": "Kurir",
-      "category": "Људска права",
-      "summary": "",
-      "breaking": true,
-      "alert": false,
-      "priority": 100
     },
     {
       "id": "55314-putevi-srbije-upozorili-na-poledicu-i-ledenu-kisu-vest",
@@ -113,6 +85,20 @@
       "priority": 100
     },
     {
+      "id": "ebu-zaplenjena-veca-kolicina-droge-uhapsena-27-godisnjakinja",
+      "title": "UHAPŠENA DEVOJKA! U stanu krila više od 11.000 tableta ekstazija, 125 grama kokaina i još mnogo vrsta narkotika! Velika akcija policije u Novom Zagrebu",
+      "url": "https://www.kurir.rs/region/hrvatska/10183354/u-novom-zagrebu-zaplenjena-veca-kolicina-droge-uhapsena-27-godisnjakinja",
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T02:00:00+00:00",
+      "time": "02:00",
+      "source": "Kurir",
+      "category": "Хапшења",
+      "summary": "",
+      "breaking": false,
+      "alert": true,
+      "priority": 92
+    },
+    {
       "id": "83749-glumica-pustena-a-pevacica-u-zatvoru-zbog-pranja-novca",
       "title": "U velikoj akciji policije uhapšena pevačica zbog sumnju na pranje novca: Istraga obuhvatila i popularnu glumicu ali je puštena posle saslušanja",
       "url": "https://www.kurir.rs/zabava/pop-kultura/10183749/glumica-pustena-a-pevacica-u-zatvoru-zbog-pranja-novca",
@@ -134,20 +120,6 @@
       "datetime": "2026-12-06T19:41:52+00:00",
       "time": "19:41",
       "source": "Kurir",
-      "category": "Хапшења",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 92
-    },
-    {
-      "id": "ragujevcu-obecao-da-ce-biti-predsednik-svih-gradjana-hjxx4lk",
-      "title": "Saičić u Kragujevcu: Želim da budem predsednik svih građana",
-      "url": "https://www.blic.rs/vesti/politika/radomir-saicic-u-kragujevcu-obecao-da-ce-biti-predsednik-svih-gradjana/hjxx4lk",
-      "date": "2026-12-06",
-      "datetime": "2026-12-06T16:58:08+00:00",
-      "time": "16:58",
-      "source": "Blic",
       "category": "Хапшења",
       "summary": "",
       "breaking": false,
@@ -232,20 +204,6 @@
       "datetime": "2026-12-06T16:46:06+00:00",
       "time": "16:46",
       "source": "Danas",
-      "category": "Криминал",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 90
-    },
-    {
-      "id": "ziv-na-saslusanje-u-jtok-oglasio-se-nenad-stefanovic-wmdypjg",
-      "title": "\"Tri tužioca dobili poziv na saslušanje u JTOK, ja nisam\" Oglasio se Nenad Stefanović",
-      "url": "https://www.blic.rs/vesti/hronika/tri-javna-tuzioca-dobila-poziv-na-saslusanje-u-jtok-oglasio-se-nenad-stefanovic/wmdypjg",
-      "date": "2026-12-06",
-      "datetime": "2026-12-06T15:44:59+00:00",
-      "time": "15:44",
-      "source": "Blic",
       "category": "Криминал",
       "summary": "",
       "breaking": false,
@@ -407,20 +365,6 @@
       "priority": 66
     },
     {
-      "id": "-tuzilastvo-u-beogradu-povodom-smrti-devojke-na-filozofskom-",
-      "title": "Više javno tužilaštvo u Beogradu o smrti devojke na Filozofskom fakultetu",
-      "url": "https://nova.rs/vesti/hronika/oglasilo-se-vise-javno-tuzilastvo-u-beogradu-povodom-smrti-devojke-na-filozofskom/",
-      "date": "2026-12-06",
-      "datetime": "2026-12-06T16:57:42+00:00",
-      "time": "16:57",
-      "source": "Nova",
-      "category": "Тужилаштво",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 66
-    },
-    {
       "id": "-vise-javno-tuzilastvo-smrt-devojka-filozofski-fakultet-html",
       "title": "ВЈТ: Смрт студенткиње Филозофског факултета није последица дела за које се гони по службеној дужности",
       "url": "https://www.rts.rs/vesti/hronika/6100268/vise-javno-tuzilastvo-smrt-devojka-filozofski-fakultet.html",
@@ -435,20 +379,6 @@
       "priority": 66
     },
     {
-      "id": "inje-na-filozofskom-fakultetu-oglasilo-se-tuzilastvo-shlc2zn",
-      "title": "Stigao rasplet slučaja smrti studentkinje na Filozofskom fakultetu: Oglasilo se Više javno tužilaštvo u Beogradu",
-      "url": "https://www.blic.rs/vesti/hronika/rasplet-slucaja-smrti-studentkinje-na-filozofskom-fakultetu-oglasilo-se-tuzilastvo/shlc2zn",
-      "date": "2026-12-06",
-      "datetime": "2026-12-06T15:54:52+00:00",
-      "time": "15:54",
-      "source": "Blic",
-      "category": "Тужилаштво",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 66
-    },
-    {
       "id": "lac-nenad-stefanovic-nisam-dobio-poziv-jtok-a-za-saslusanje-",
       "title": "Nenad Stefanović za N1: Nisam dobio poziv JTOK-a, za zakazivanje saslušanja saznao sam iz medija",
       "url": "https://n1info.rs/vesti/tuzilac-nenad-stefanovic-nisam-dobio-poziv-jtok-a-za-saslusanje/",
@@ -456,20 +386,6 @@
       "datetime": "2026-12-06T15:09:13+00:00",
       "time": "15:09",
       "source": "N1",
-      "category": "Тужилаштво",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 66
-    },
-    {
-      "id": "-www-rts-rs-vesti-hronika-6100124-tehnomanija-pozar-nis-html",
-      "title": "Пожар у објекту \"Техноманије\" у Нишу; Тужилаштво: Молотовљев коктел бачен на објекат",
-      "url": "https://www.rts.rs/vesti/hronika/6100124/tehnomanija-pozar-nis.html",
-      "date": "2026-12-06",
-      "datetime": "2026-12-06T13:08:53+00:00",
-      "time": "13:08",
-      "source": "RTS",
       "category": "Тужилаштво",
       "summary": "",
       "breaking": false,
@@ -533,6 +449,20 @@
       "priority": 66
     },
     {
+      "id": "gije-ovacije-predstavi-kus-petlic-u-reziji-radmile-vojvodic-",
+      "title": "Naše brljaonice, perionice, čistionice i nacionalističke mitologije: Ovacije predstavi „Kus petlić“ u režiji Radmile Vojvodić",
+      "url": "https://www.danas.rs/kultura/nase-brljaonice-perionice-cistionice-i-nacionalisticke-mitologije-ovacije-predstavi-kus-petlic-u-reziji-radmile-vojvodic/",
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T00:48:42+00:00",
+      "time": "00:48",
+      "source": "Danas",
+      "category": "Људска права",
+      "summary": "",
+      "breaking": false,
+      "alert": true,
+      "priority": 60
+    },
+    {
       "id": "-a-radomir-saicic-rat-hrvatska-studenti-izbori-33913437-html",
       "title": "Šta je poznato o ratnoj prošlosti Radomira Saičića?",
       "url": "https://www.slobodnaevropa.org/a/radomir-saicic-rat-hrvatska-studenti-izbori/33913437.html",
@@ -575,6 +505,20 @@
       "priority": 32
     },
     {
+      "id": "-korupcionaska-afera-u-hrvatskoj-pet-osumnjicenih-u-pritvoru",
+      "title": "VELIKA KORUPCIONAŠKA AFERA TRESE HRVATSKU! Trojica funkcionera HDZ-a završila u pritvoru, visokorangirani policajac priznao krivicu",
+      "url": "https://www.kurir.rs/region/hrvatska/10183768/korupcionaska-afera-u-hrvatskoj-pet-osumnjicenih-u-pritvoru",
+      "date": "2026-12-06",
+      "datetime": "2026-12-06T22:10:48+00:00",
+      "time": "22:10",
+      "source": "Kurir",
+      "category": "Корупција",
+      "summary": "",
+      "breaking": false,
+      "alert": false,
+      "priority": 30
+    },
+    {
       "id": "buhvati-zakon-o-lustraciji-koji-najavljuje-studentska-lista-",
       "title": "Do deset godina bez javne funkcije: Koga bi mogao da obuhvati zakon o lustraciji koji najavljuje Studentska lista",
       "url": "https://nova.rs/vesti/politika/do-deset-godina-bez-javne-funkcije-koga-bi-mogao-da-obuhvati-zakon-o-lustraciji-koji-najavljuje-studentska-lista/",
@@ -587,20 +531,6 @@
       "breaking": false,
       "alert": false,
       "priority": 30
-    },
-    {
-      "id": "a-sutra-opstenarodni-mars-protiv-hapsenja-nasima-haradinaja-",
-      "title": "Sutra opštenarodni marš protiv hapšenja Nasima Haradinaja",
-      "url": "https://www.danas.rs/vesti/politika/sutra-opstenarodni-mars-protiv-hapsenja-nasima-haradinaja/",
-      "date": "2026-12-06",
-      "datetime": "2026-12-06T15:56:57+00:00",
-      "time": "15:56",
-      "source": "Danas",
-      "category": "Хапшења",
-      "summary": "",
-      "breaking": false,
-      "alert": false,
-      "priority": 26
     },
     {
       "id": "-nova-rs-global-pad-naser-oric-stevandiceva-frizerka-zdrale-",
@@ -659,18 +589,18 @@
       "priority": 25
     },
     {
-      "id": "radar-nova-rs-drustvo-reforma-pravosuda-bojan-spaic-feljton-",
-      "title": "Vanredno vetiranje ili redovna provera integriteta?",
-      "url": "https://radar.nova.rs/drustvo/reforma-pravosuda-bojan-spaic-feljton/",
-      "date": "2026-11-30",
-      "datetime": "2026-11-30T23:03:00+00:00",
-      "time": "23:03",
-      "source": "Radar",
-      "category": "Правосуђе",
+      "id": "-hakeri-upali-u-sistem-popularne-aplikacije-i-ukrali-rqgdwz5",
+      "title": "Koristite li menadžer lozinki? Hakeri upali u sistem popularne aplikacije i ukrali podatke korisnika - evo šta treba da uradite odmah",
+      "url": "https://www.blic.rs/it/koristite-li-menadzer-lozinki-hakeri-upali-u-sistem-popularne-aplikacije-i-ukrali/rqgdwz5",
+      "date": "2026-12-06",
+      "datetime": "2026-12-06T21:34:50+00:00",
+      "time": "21:34",
+      "source": "Blic",
+      "category": "Криминал",
       "summary": "",
       "breaking": false,
       "alert": false,
-      "priority": 25
+      "priority": 24
     },
     {
       "id": "ar-krik-a-bozidar-milovac-dobitnik-priznanja-marina-kovacev-",
@@ -699,6 +629,76 @@
       "breaking": false,
       "alert": false,
       "priority": 8
+    },
+    {
+      "id": "ecijalni-sud-kosovo-zakon-izmene-eu-plan-rasta-33913847-html",
+      "title": "Izmene Zakona o Specijalom sudu mogle bi da ugroze sredstva za Kosovo iz EU Plana rasta",
+      "url": "https://www.slobodnaevropa.org/a/specijalni-sud-kosovo-zakon-izmene-eu-plan-rasta/33913847.html",
+      "date": "2026-12-05",
+      "datetime": "2026-12-05T09:38:39+00:00",
+      "time": "09:38",
+      "source": "RSE Balkan",
+      "category": "Плате и зараде",
+      "summary": "",
+      "breaking": false,
+      "alert": false,
+      "priority": 8
+    },
+    {
+      "id": "somalija-vise-od-30-poginulih-u-sukobima-u-gradu-baidoa-vest",
+      "title": "Eksplozije i pucnjava paralisali grad; Više od 30 poginulih u sukobima u Somaliji VIDEO",
+      "url": "https://www.b92.net/info/svet/291205/somalija-vise-od-30-poginulih-u-sukobima-u-gradu-baidoa/vest",
+      "date": "2026-12-06",
+      "datetime": "2026-12-06T21:30:00+00:00",
+      "time": "21:30",
+      "source": "B92",
+      "category": "Полиција",
+      "summary": "",
+      "breaking": false,
+      "alert": false,
+      "priority": 4
+    },
+    {
+      "id": "nesreca-u-krusevcu-aiutomobi-se-prevrnuo-nasred-puta-2q0srtx",
+      "title": "Automobil prevrnuo nasred puta: Teška saobraćajna nesreća u Kruševcu, policija na terenu (video)",
+      "url": "https://www.blic.rs/vesti/hronika/teska-saobrazajna-nesreca-u-krusevcu-aiutomobi-se-prevrnuo-nasred-puta/2q0srtx",
+      "date": "2026-12-06",
+      "datetime": "2026-12-06T18:52:38+00:00",
+      "time": "18:52",
+      "source": "Blic",
+      "category": "Полиција",
+      "summary": "",
+      "breaking": false,
+      "alert": false,
+      "priority": 4
+    },
+    {
+      "id": "5161-cernica-cetvoro-maloletnika-zbog-ostecenja-zvonare-vest",
+      "title": "Identifikovana četiri maloletnika, osumnjičena da su oštetili zvonik crkve u Cernici",
+      "url": "https://www.euronews.rs/srbija/aktuelno/255161/cernica-cetvoro-maloletnika-zbog-ostecenja-zvonare/vest",
+      "date": "2026-12-05",
+      "datetime": "2026-12-05T11:40:00+00:00",
+      "time": "11:40",
+      "source": "Euronews Serbia",
+      "category": "Полиција",
+      "summary": "",
+      "breaking": false,
+      "alert": false,
+      "priority": 4
+    },
+    {
+      "id": "ww-kurir-rs-sport-kosarka-10183317-kino-lili-potpisao-za-mzt",
+      "title": "SJAJNI AMERIKANAC STIGAO U SKOPLJE! MZT predstavio moćno pojačanje!",
+      "url": "https://www.kurir.rs/sport/kosarka/10183317/kino-lili-potpisao-za-mzt",
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T01:45:00+00:00",
+      "time": "01:45",
+      "source": "Kurir",
+      "category": "Људска права",
+      "summary": "",
+      "breaking": false,
+      "alert": false,
+      "priority": 0
     }
   ],
   "all_sources": [
