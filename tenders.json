@@ -1,9 +1,75 @@
 [
   {
     "winner": null,
-    "accepted": 424800.0,
+    "accepted": 5422560.0,
+    "lowest": 2222.0,
+    "difference": 5420338.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 106589539,
+    "file": "documents/106589539_Odluka o dodeli ugovora.docx"
+  },
+  {
+    "winner": null,
+    "accepted": 17500000.0,
+    "lowest": 1250.0,
+    "difference": 17498750.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 100122835,
+    "file": "documents/100122835_Odluka o dodeli ugovora.docx"
+  },
+  {
+    "winner": null,
+    "accepted": 1387064.4,
     "lowest": 12202.0,
-    "difference": 412598.0,
+    "difference": 1374862.4,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 103920327,
+    "file": "documents/103920327_Odluka o dodeli ugovora.docx"
+  },
+  {
+    "winner": null,
+    "accepted": 7500000.0,
+    "lowest": 12202.0,
+    "difference": 7487798.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 108867275,
+    "file": "documents/108867275_Odluka o dodeli ugovora.docx"
+  },
+  {
+    "winner": "ORNAMENT-INVESTINZENJERING DOO",
+    "accepted": 6666666.67,
+    "lowest": 11920.0,
+    "difference": 6654746.67,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 107487639,
+    "file": "documents/107487639_odluka-o-dodeli-ugovora-299.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 9588702.0,
+    "lowest": 10202.0,
+    "difference": 9578500.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 111872249,
+    "file": "documents/111872249_Odluka o dodeli ugovora.docx"
+  },
+  {
+    "winner": null,
+    "accepted": 90000.0,
+    "lowest": 12202.0,
+    "difference": 77798.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
@@ -12,68 +78,24 @@
   },
   {
     "winner": null,
-    "accepted": 18000000.0,
-    "lowest": 11120.0,
-    "difference": 17988880.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 113147500,
-    "file": "documents/113147500_Odluka o dodeli ugovora.docx"
-  },
-  {
-    "winner": null,
-    "accepted": 18000000.0,
-    "lowest": 11120.0,
-    "difference": 17988880.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 101728416,
-    "file": "documents/101728416_Odluka o dodeli ugovora.docx"
-  },
-  {
-    "winner": null,
-    "accepted": 572100.0,
-    "lowest": 1920.0,
-    "difference": 570180.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 100388569,
-    "file": "documents/100388569_Odluka o dodeli ugovora  i obustavi postupka po stavci LAB-134.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 450000000.0,
+    "accepted": 40000.0,
     "lowest": 12202.0,
-    "difference": 449987798.0,
+    "difference": 27798.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 104812439,
-    "file": "documents/104812439_Odluka o dodeli ugovora.docx"
+    "id": 100209988,
+    "file": "documents/100209988_Odluka o dodeli ugovora.docx"
   },
   {
     "winner": null,
-    "accepted": 379500.0,
+    "accepted": 47040.0,
     "lowest": 12202.0,
-    "difference": 367298.0,
+    "difference": 34838.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 101645578,
-    "file": "documents/101645578_Odluka o dodeli SDN 12.pdf"
-  },
-  {
-    "winner": "RSD Ugovor se dodeljuje pr",
-    "accepted": 10350000.0,
-    "lowest": 2120.0,
-    "difference": 10347880.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 109012058,
-    "file": "documents/109012058_Odluka o dodeli ugovora.pdf"
+    "id": 100579471,
+    "file": "documents/100579471_Odluka o dodeli ugovora.docx"
   }
 ]
