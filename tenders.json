@@ -1,6 +1,39 @@
 [
   {
     "winner": null,
+    "accepted": 409944.0,
+    "lowest": 10202.0,
+    "difference": 399742.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 100040911,
+    "file": "documents/100040911_Odluka o dodeli narudzbenice.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 4200000.0,
+    "lowest": 6115.0,
+    "difference": 4193885.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 103920327,
+    "file": "documents/103920327_Odluka o dodeli ugovora.docx"
+  },
+  {
+    "winner": null,
+    "accepted": 1800000.0,
+    "lowest": 12202.0,
+    "difference": 1787798.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 107659818,
+    "file": "documents/107659818_Odluka o dodeli ugovora.docx"
+  },
+  {
+    "winner": null,
     "accepted": 5900960.0,
     "lowest": 2214.0,
     "difference": 5898746.0,
@@ -56,17 +89,6 @@
   },
   {
     "winner": null,
-    "accepted": 927200.0,
-    "lowest": 12202.0,
-    "difference": 914998.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 100040911,
-    "file": "documents/100040911_8-05-56-2026-5.pdf"
-  },
-  {
-    "winner": null,
     "accepted": 7601580.0,
     "lowest": 12202.0,
     "difference": 7589378.0,
@@ -75,27 +97,5 @@
     "rejection_reasons": [],
     "id": 100338002,
     "file": "documents/100338002_Odluka o dodeli ugovora.docx"
-  },
-  {
-    "winner": null,
-    "accepted": 6711700.0,
-    "lowest": 1263.0,
-    "difference": 6710437.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 102002701,
-    "file": "documents/102002701_ODLUKA o dodeli ugovora  - Redovan monitoring buke u gradu Vršcu.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 3150000.0,
-    "lowest": 4363.0,
-    "difference": 3145637.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 103677535,
-    "file": "documents/103677535_Odluka o dodeli ugovora.docx"
   }
 ]
