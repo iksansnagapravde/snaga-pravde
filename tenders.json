@@ -1,46 +1,68 @@
 [
   {
-    "winner": "RSD Ugovor se dodeljuje pr",
-    "accepted": 1825000.0,
-    "lowest": 2211.0,
-    "difference": 1822789.0,
+    "winner": null,
+    "accepted": 12202.0,
+    "lowest": 1650.0,
+    "difference": 10552.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 103812117,
-    "file": "documents/103812117_Odl. o dodeli ugovora-poz 197-Oprema za pp zaštitu 2026 II.pdf"
+    "id": 113378798,
+    "file": "documents/113378798_Odluka o dodeli ugovora.docx"
   },
   {
     "winner": null,
-    "accepted": 591852.0,
-    "lowest": 1202.0,
-    "difference": 590650.0,
+    "accepted": 3600000.0,
+    "lowest": 9899.0,
+    "difference": 3590101.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 101065174,
-    "file": "documents/101065174_Odluka.pdf"
+    "id": 103920327,
+    "file": "documents/103920327_ODLUKA O DODELI UGOVORA.pdf"
   },
   {
     "winner": null,
-    "accepted": 5600000.0,
-    "lowest": 2211.0,
-    "difference": 5597789.0,
+    "accepted": 6329460.0,
+    "lowest": 12202.0,
+    "difference": 6317258.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 107091979,
-    "file": "documents/107091979_Odl. o dodeli ugovora-poz 219-Sadnice i reznice 2026.pdf"
+    "id": 109572909,
+    "file": "documents/109572909_Odluka o dodeli ugovora laboratorijski uredaji.pdf"
   },
   {
     "winner": null,
-    "accepted": 1859999.86,
-    "lowest": 4212.0,
-    "difference": 1855787.86,
+    "accepted": 6329460.0,
+    "lowest": 12202.0,
+    "difference": 6317258.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 112523287,
-    "file": "documents/112523287_Odluka o dodeli ugovora.docx"
+    "id": 110244960,
+    "file": "documents/110244960_Odluka o dodeli ugovora laboratorijski uredaji.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 6329460.0,
+    "lowest": 12202.0,
+    "difference": 6317258.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 101822498,
+    "file": "documents/101822498_Odluka o dodeli ugovora laboratorijski uredaji.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 2572800.0,
+    "lowest": 2312.0,
+    "difference": 2570488.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 110210603,
+    "file": "documents/110210603_Odluka o dodeli ugovora.docx"
   }
 ]
