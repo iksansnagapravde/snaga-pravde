@@ -2697,61 +2697,7 @@
        SLANJE DIGITALNE PRISTUPNICE
     ======================================= */
 
-    form.addEventListener("submit", function (event) {
-
-
-      event.preventDefault();
-
-      if (!formReady) {
-
-        formStatus.className = "status error";
-
-        formStatus.textContent =
-          "Slanje pristupnice još nije aktivirano.";
-
-        return;
-
-      }
-
-      validateSignature();
-
-      if (!form.reportValidity()) {
-
-        return;
-
-      }
-
-      document.getElementById("submissionTime").value =
-        new Date().toISOString();
-
-      const formData = new FormData(form);
-
-      if (formData.get("_gotcha")) {
-
-        return;
-
-      }
-
-      const lines = [
-        "*NOVA DIGITALNA PRISTUPNICA*",
-        "*IKSAN – SNAGA PRAVDE*",
-        "================================",
-        ""
-      ];
-
-      for (const [key, value] of formData.entries()) {
-
-        if (key !== "_gotcha" && key !== "_subject") {
-
-          lines.push(
-            "*" + key + ":* " +
-            (String(value).trim() || "Nije navedeno")
-          );
-
-        }
-
-      }
-
+  
       
     form.addEventListener("submit", async function (event) {
 
