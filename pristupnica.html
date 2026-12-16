@@ -2314,7 +2314,7 @@
        obavestenje o obradi podataka.
     ======================================= */
 
-    const FORM_ENDPOINT = "";
+    const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbzotaHwlvZA_BwZenxkbdMGjMInPC3Dlv32LNZtOX-IyYmp3N9o3er8TtDx6e1RSuxqqA/exec";
 
     const PRIVACY_APPROVED = false;
 
@@ -2328,7 +2328,7 @@
       document.getElementById("formStatus");
 
     const endpointValid =
-      /^https:\/\/formspree\.io\/f\/[a-zA-Z0-9]+$/
+      /^https:\/\/script\.google\.com\/macros\/s\/[a-zA-Z0-9_-]+\/exec$/
         .test(FORM_ENDPOINT);
 
     const formReady =
@@ -2436,24 +2436,47 @@
 
       try {
 
-        const response = await fetch(FORM_ENDPOINT, {
+               const formData = new FormData(form);
 
-          method: "POST",
+        const escapeHtml = (value) =>
+          String(value)
+            .replace(/&/g, "&amp;")
+            .replace(/</g, "&lt;")
+            .replace(/>/g, "&gt;")
+            .replace(/"/g, "&quot;")
+            .replace(/'/g, "&#39;");
 
-          body: new FormData(form),
+        const lines = [
+          "NOVA DIGITALNA PRISTUPNICA - IKSAN",
+          "================================"
+        ];
 
-          headers: {
-
-            "Accept": "application/json"
-
+        for (const [key, value] of formData.entries()) {
+          if (key !== "_gotcha" && key !== "_subject") {
+            lines.push(key + ": " + escapeHtml(value));
           }
+        }
 
+        const payload = {
+          ime: "PRISTUPNICA - " + escapeHtml(fullName.value),
+          email: document.getElementById("email").value.trim()
+            || "iksan.snaga.pravde@gmail.com",
+          poruka: lines.join("\n"),
+          website: formData.get("_gotcha") || ""
+        };
+
+        const response = await fetch(FORM_ENDPOINT, {
+          method: "POST",
+          headers: {
+            "Content-Type": "text/plain;charset=UTF-8"
+          },
+          body: JSON.stringify(payload)
         });
 
-        if (!response.ok) {
+        const result = await response.json();
 
+        if (!response.ok || result.ok !== true || result.note) {
           throw new Error("Pristupnica nije poslata.");
-
         }
 
         formStatus.className = "status success";
