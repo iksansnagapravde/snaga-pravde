@@ -1970,10 +1970,45 @@
               Podaci se ne koriste u komercijalne svrhe.
             </p>
 
+                        <p>
+              <strong>Način elektronskog podnošenja pristupnice</strong>
+            </p>
+
             <p>
               Elektronski prijem pristupnica ostvaruje
-              se putem Google Apps Script servisa
-              i službene elektronske pošte Udruženja.
+              se putem WhatsApp servisa na službeni
+              broj Udruženja +381 66 585 77 07.
+            </p>
+
+            <p>
+              Klikom na dugme za slanje pristupnice
+              popunjeni podaci prenose se u WhatsApp
+              radi pripreme poruke namenjene Udruženju.
+              Pristupnik samostalno potvrđuje slanje
+              pripremljene poruke.
+            </p>
+
+            <p>
+              Prilikom korišćenja WhatsApp servisa
+              određeni podaci mogu biti obrađivani
+              od strane pružaoca usluge, uključujući
+              obradu izvan Republike Srbije.
+            </p>
+
+            <p>
+              Dodatne informacije o obradi podataka
+              od strane pružaoca usluge dostupne su
+              u politici privatnosti WhatsApp servisa:
+            </p>
+
+            <p>
+              <a href="https://www.whatsapp.com/legal/privacy-policy"
+                 target="_blank"
+                 rel="noopener noreferrer">
+
+                Politika privatnosti WhatsApp-a
+
+              </a>
             </p>
             <p>
               <strong>Pravni osnov obrade podataka</strong>
@@ -2135,18 +2170,32 @@
                   class="submit-btn"
                   disabled>
 
-            POŠALJI DIGITALNU PRISTUPNICU
+            POŠALJI PRISTUPNICU PUTEM WHATSAPP-A
 
           </button>
 
-          <div id="formStatus"
+                    <div id="formStatus"
                class="status"
                role="status"
                aria-live="polite">
 
             Elektronsko podnošenje pristupnice
-            trenutno nije aktivirano.
+            putem WhatsApp-a trenutno nije aktivirano.
 
+          </div>
+
+          <p style="font-size: 14px; text-align: center;">
+
+            Pristupnica se dostavlja putem WhatsApp-a
+            na službeni broj Udruženja +381 66 585 77 07.
+
+            Nakon otvaranja WhatsApp-a potrebno je
+            potvrditi slanje pripremljene poruke.
+
+            Samo otvaranje WhatsApp-a ne predstavlja
+            potvrdu uspešnog podnošenja pristupnice.
+
+          </p>
           </div>
 
           <noscript>
@@ -2347,17 +2396,11 @@
     document.getElementById("currentYear").textContent =
       today.getFullYear();
 
-    /* ======================================
-       FORMSPREE - POVEZIVANJE SA EMAILOM
-
-       Ovde se naknadno unosi adresa obrasca
-       dobijena nakon registracije na Formspree.
-
-       Ne aktivirati dok nije objavljeno potpuno
-       obavestenje o obradi podataka.
+        /* ======================================
+       POVEZIVANJE SA WHATSAPP-OM
     ======================================= */
 
-    const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbzotaHwlvZA_BwZenxkbdMGjMInPC3Dlv32LNZtOX-IyYmp3N9o3er8TtDx6e1RSuxqqA/exec";
+    const WHATSAPP_NUMBER = "381665857707";
 
     const PRIVACY_APPROVED = true;
 
@@ -2370,21 +2413,14 @@
     const formStatus =
       document.getElementById("formStatus");
 
-    const endpointValid =
-      /^https:\/\/script\.google\.com\/macros\/s\/[a-zA-Z0-9_-]+\/exec$/
-        .test(FORM_ENDPOINT);
-
-    const formReady =
-      endpointValid && PRIVACY_APPROVED;
+    const formReady = PRIVACY_APPROVED;
 
     if (formReady) {
-
-      form.action = FORM_ENDPOINT;
 
       submitButton.disabled = false;
 
       formStatus.textContent =
-        "Popunite obavezna polja i pošaljite pristupnicu.";
+        "Popunite pristupnicu i pošaljite putem WhatsApp-a.";
 
     }
 
@@ -2441,7 +2477,8 @@
        SLANJE DIGITALNE PRISTUPNICE
     ======================================= */
 
-    form.addEventListener("submit", async function (event) {
+    
+    form.addEventListener("submit", function (event) {
 
       event.preventDefault();
 
@@ -2467,103 +2504,50 @@
       document.getElementById("submissionTime").value =
         new Date().toISOString();
 
-      submitButton.disabled = true;
+      const formData = new FormData(form);
 
-      submitButton.textContent =
-        "SLANJE PRISTUPNICE...";
+      if (formData.get("_gotcha")) {
+
+        return;
+
+      }
+
+      const lines = [
+        "*NOVA DIGITALNA PRISTUPNICA*",
+        "*IKSAN – SNAGA PRAVDE*",
+        "================================",
+        ""
+      ];
+
+      for (const [key, value] of formData.entries()) {
+
+        if (key !== "_gotcha" && key !== "_subject") {
+
+          lines.push(
+            "*" + key + ":* " +
+            (String(value).trim() || "Nije navedeno")
+          );
+
+        }
+
+      }
+
+      lines.push("");
+      lines.push("================================");
+      lines.push("www.snagapravde.rs");
+
+      const message = lines.join("\n");
+
+      const whatsappURL =
+        "https://wa.me/" + WHATSAPP_NUMBER +
+        "?text=" + encodeURIComponent(message);
 
       formStatus.className = "status";
 
       formStatus.textContent =
-        "Molimo sačekajte. Pristupnica se šalje.";
+        "Potvrdite slanje pristupnice u WhatsApp-u.";
 
-      try {
-
-               const formData = new FormData(form);
-
-        const escapeHtml = (value) =>
-          String(value)
-            .replace(/&/g, "&amp;")
-            .replace(/</g, "&lt;")
-            .replace(/>/g, "&gt;")
-            .replace(/"/g, "&quot;")
-            .replace(/'/g, "&#39;");
-
-        const lines = [
-          "NOVA DIGITALNA PRISTUPNICA - IKSAN",
-          "================================"
-        ];
-
-        for (const [key, value] of formData.entries()) {
-          if (key !== "_gotcha" && key !== "_subject") {
-            lines.push(key + ": " + escapeHtml(value));
-          }
-        }
-
-        const payload = {
-          ime: "PRISTUPNICA - " + escapeHtml(fullName.value),
-          email: document.getElementById("email").value.trim()
-            || "iksan.snaga.pravde@gmail.com",
-          poruka: lines.join("\n"),
-          website: formData.get("_gotcha") || ""
-        };
-
-        const response = await fetch(FORM_ENDPOINT, {
-          method: "POST",
-          headers: {
-            "Content-Type": "text/plain;charset=UTF-8"
-          },
-          body: JSON.stringify(payload)
-        });
-
-        const result = await response.json();
-
-        if (!response.ok || result.ok !== true || result.note) {
-          throw new Error("Pristupnica nije poslata.");
-        }
-
-        formStatus.className = "status success";
-
-        formStatus.textContent =
-
-          "Vaša pristupnica je uspešno poslata. " +
-
-          "Hvala vam na interesovanju za rad Udruženja " +
-
-          "IKSAN – SNAGA PRAVDE. " +
-
-          "Ovo je potvrda podnošenja zahteva, " +
-
-          "a ne automatskog prijema u članstvo.";
-
-        form.reset();
-
-        document.getElementById("submissionDate").value =
-          localDate;
-
-        signature.setCustomValidity("");
-
-        submitButton.textContent =
-          "PRISTUPNICA JE POSLATA";
-
-      } catch (error) {
-
-        formStatus.className = "status error";
-
-        formStatus.textContent =
-
-          "Nije potvrđeno uspešno slanje pristupnice. " +
-
-          "Proverite internet vezu ili kontaktirajte " +
-
-          "Udruženje pre ponovnog slanja.";
-
-        submitButton.disabled = false;
-
-        submitButton.textContent =
-          "POŠALJI DIGITALNU PRISTUPNICU";
-
-      }
+      window.location.href = whatsappURL;
 
     });
 
