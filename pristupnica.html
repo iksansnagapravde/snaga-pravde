@@ -1980,13 +1980,20 @@
               broj Udruženja +381 66 585 77 07.
             </p>
 
+            
             <p>
-              Klikom na dugme za slanje pristupnice
-              popunjeni podaci prenose se u WhatsApp
-              radi pripreme poruke namenjene Udruženju.
-              Pristupnik samostalno potvrđuje slanje
-              pripremljene poruke.
+              Klikom na dugme za generisanje PDF pristupnice
+              popunjeni podaci obrađuju se u internet
+              pregledaču pristupnika radi izrade PDF dokumenta.
+
+              Pristupnik preuzima dokument na svoj uređaj,
+              prilaže ga u WhatsApp-u i samostalno potvrđuje
+              slanje na službeni broj Udruženja.
+
+              Pristupniku se preporučuje da preuzeti dokument
+              zaštiti od neovlašćenog pristupa.
             </p>
+
 
             <p>
               Prilikom korišćenja WhatsApp servisa
@@ -2165,14 +2172,16 @@
 
           <!-- DUGME ZA SLANJE -->
 
+
           <button type="submit"
                   id="submitButton"
                   class="submit-btn"
                   disabled>
 
-            POŠALJI PRISTUPNICU PUTEM WHATSAPP-A
+            GENERIŠI PDF PRISTUPNICU
 
           </button>
+
 
                     <div id="formStatus"
                class="status"
@@ -2302,6 +2311,14 @@
     Пишите нам
 
   </a>
+
+    <!-- ======================================
+       BIBLIOTEKE ZA GENERISANJE PDF DOKUMENTA
+  ======================================= -->
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.2/jspdf.umd.min.js"></script>
 
   <!-- ======================================
        JAVASCRIPT
@@ -2473,12 +2490,215 @@
       validateSignature
     );
 
+    
+    /* ======================================
+       GENERISANJE PDF PRISTUPNICE
+    ======================================= */
+
+    async function generatePDF() {
+
+      const { jsPDF } = window.jspdf;
+
+      const pdf = new jsPDF("p", "mm", "a4");
+
+      const copy = form.cloneNode(true);
+
+      const originalFields =
+        form.querySelectorAll("input, textarea, select");
+
+      const copiedFields =
+        copy.querySelectorAll("input, textarea, select");
+
+      originalFields.forEach(function (field, index) {
+
+        copiedFields[index].value = field.value;
+
+        if (
+          field.type === "checkbox" ||
+          field.type === "radio"
+        ) {
+
+          copiedFields[index].checked = field.checked;
+
+        }
+
+      });
+
+      copy.querySelectorAll("details").forEach(function (item) {
+
+        item.open = true;
+
+      });
+
+      copy.querySelectorAll(
+        "button, #formStatus, noscript"
+      ).forEach(function (item) {
+
+        item.remove();
+
+      });
+
+      const wrapper = document.createElement("div");
+
+      wrapper.style.cssText =
+        "position:absolute;left:-10000px;top:0;" +
+        "width:794px;padding:35px;box-sizing:border-box;" +
+        "background:#ffffff;color:#111111;";
+
+      const heading = document.createElement("div");
+
+      heading.style.cssText =
+        "text-align:center;margin-bottom:25px;" +
+        "color:#111111;";
+
+            const originalLogo = Array.from(
+        document.querySelectorAll("img")
+      ).find(function (img) {
+
+        return /logo/i.test(
+          img.getAttribute("src") + " " +
+          img.getAttribute("alt")
+        );
+
+      });
+
+      if (originalLogo) {
+
+        const pdfLogo = originalLogo.cloneNode(true);
+
+        pdfLogo.style.cssText =
+          "display:block;width:110px;" +
+          "height:auto;margin:0 auto 15px;";
+
+        heading.appendChild(pdfLogo);
+
+      }
+
+      heading.insertAdjacentHTML(
+        "beforeend",
+
+        "<h1>IKSAN – SNAGA PRAVDE</h1>" +
+        "<p>Udruženje građana</p>" +
+        "<p>Vojvode Stepe 127, sprat II, stan 7</p>" +
+        "<p>Voždovac, Beograd, Republika Srbija</p>" +
+        "<p>MB: 28406312 | PIB: 115357260</p>" +
+        "<p>Telefon: +381 66 585 77 07</p>" +
+        "<p>iksan.snaga.pravde@gmail.com</p>" +
+        "<p>www.snagapravde.rs</p>" +
+        "<hr>" +
+        "<h2>DIGITALNA PRISTUPNICA</h2>"
+
+      );
+
+      wrapper.appendChild(heading);
+      wrapper.appendChild(copy);
+
+      document.body.appendChild(wrapper);
+
+      try {
+
+        const canvas = await html2canvas(wrapper, {
+
+          scale: 2,
+          backgroundColor: "#ffffff",
+          useCORS: true
+
+        });
+
+        const pageWidth = 190;
+        const pageHeight = 267;
+
+        const sliceHeight = Math.floor(
+          canvas.width * pageHeight / pageWidth
+        );
+
+        let pageNumber = 0;
+
+        for (
+          let offset = 0;
+          offset < canvas.height;
+          offset += sliceHeight
+        ) {
+
+          const pageCanvas =
+            document.createElement("canvas");
+
+          pageCanvas.width = canvas.width;
+
+          pageCanvas.height = Math.min(
+            sliceHeight,
+            canvas.height - offset
+          );
+
+          const context =
+            pageCanvas.getContext("2d");
+
+          context.drawImage(
+            canvas,
+            0, offset,
+            canvas.width, pageCanvas.height,
+            0, 0,
+            canvas.width, pageCanvas.height
+          );
+
+          if (pageNumber > 0) {
+
+            pdf.addPage();
+
+          }
+
+          pdf.addImage(
+            pageCanvas.toDataURL("image/png"),
+            "PNG",
+            10,
+            10,
+            pageWidth,
+            pageCanvas.height * pageWidth /
+              canvas.width
+          );
+
+          pageNumber++;
+
+          pdf.setFontSize(9);
+
+          pdf.text(
+            String(pageNumber),
+            105,
+            290,
+            { align: "center" }
+          );
+
+        }
+
+        const safeName = fullName.value
+          .trim()
+          .replace(/[^\p{L}\p{N}]+/gu, "_");
+
+        const filename =
+          "IKSAN_PRISTUPNICA_" +
+          safeName + "_" +
+          localDate + ".pdf";
+
+        return new File(
+          [pdf.output("blob")],
+          filename,
+          { type: "application/pdf" }
+        );
+
+      } finally {
+
+        wrapper.remove();
+
+      }
+
+    }
+
     /* ======================================
        SLANJE DIGITALNE PRISTUPNICE
     ======================================= */
 
-    
     form.addEventListener("submit", function (event) {
+
 
       event.preventDefault();
 
@@ -2532,22 +2752,132 @@
 
       }
 
-      lines.push("");
-      lines.push("================================");
-      lines.push("www.snagapravde.rs");
+      
+    form.addEventListener("submit", async function (event) {
 
-      const message = lines.join("\n");
+      event.preventDefault();
 
-      const whatsappURL =
-        "https://wa.me/" + WHATSAPP_NUMBER +
-        "?text=" + encodeURIComponent(message);
+      if (!formReady) {
+
+        formStatus.className = "status error";
+
+        formStatus.textContent =
+          "Slanje pristupnice još nije aktivirano.";
+
+        return;
+
+      }
+
+      validateSignature();
+
+      if (!form.reportValidity()) {
+
+        return;
+
+      }
+
+      document.getElementById("submissionTime").value =
+        new Date().toISOString();
+
+      const formData = new FormData(form);
+
+      if (formData.get("_gotcha")) {
+
+        return;
+
+      }
+
+      submitButton.disabled = true;
+
+      submitButton.textContent =
+        "IZRADA PDF PRISTUPNICE...";
 
       formStatus.className = "status";
 
       formStatus.textContent =
-        "Potvrdite slanje pristupnice u WhatsApp-u.";
+        "Molimo sačekajte. Priprema se PDF dokument.";
 
-      window.location.href = whatsappURL;
+      try {
+
+        const pdfFile = await generatePDF();
+
+        const downloadURL =
+          URL.createObjectURL(pdfFile);
+
+        const downloadLink =
+          document.createElement("a");
+
+        downloadLink.href = downloadURL;
+
+        downloadLink.download = pdfFile.name;
+
+        document.body.appendChild(downloadLink);
+
+        downloadLink.click();
+
+        downloadLink.remove();
+
+        setTimeout(function () {
+
+          URL.revokeObjectURL(downloadURL);
+
+        }, 60000);
+
+        const message =
+          "Poštovani,\n\n" +
+          "Dostavljam popunjenu digitalnu pristupnicu " +
+          "za Udruženje IKSAN – SNAGA PRAVDE.\n\n" +
+          "PDF dokument dostavljam u prilogu.";
+
+        const whatsappURL =
+          "https://wa.me/" + WHATSAPP_NUMBER +
+          "?text=" + encodeURIComponent(message);
+
+        formStatus.className = "status";
+
+        formStatus.textContent =
+          "PDF dokument je pripremljen. " +
+          "Otvorite WhatsApp i priložite preuzeti PDF.";
+
+        const whatsappLink =
+          document.createElement("a");
+
+        whatsappLink.href = whatsappURL;
+
+        whatsappLink.target = "_blank";
+
+        whatsappLink.rel = "noopener noreferrer";
+
+        whatsappLink.textContent =
+          "OTVORI WHATSAPP I POŠALJI PDF";
+
+        whatsappLink.style.cssText =
+          "display:block;margin:20px auto;" +
+          "padding:16px;background:#128C4A;" +
+          "color:#ffffff;text-align:center;" +
+          "font-weight:bold;border-radius:8px;" +
+          "text-decoration:none;";
+
+        formStatus.appendChild(whatsappLink);
+
+      } catch (error) {
+
+        formStatus.className = "status error";
+
+        formStatus.textContent =
+          "PDF dokument nije izrađen. " +
+          "Pokušajte ponovo ili kontaktirajte Udruženje.";
+
+     
+      
+      } finally {
+
+        submitButton.disabled = false;
+
+        submitButton.textContent =
+          "GENERIŠI PDF PRISTUPNICU";
+
+      }
 
     });
 
