@@ -1,1 +1,2509 @@
 
+<!DOCTYPE html>
+<html lang="sr-Latn-RS">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <title>Digitalna pristupnica — IKSAN • Snaga pravde</title>
+
+  <link rel="icon" href="logo-white.png">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+  <style>
+
+    /* ========================================
+       OSNOVNE BOJE I PODESAVANJA
+    ======================================== */
+
+    :root {
+      --blue: #0a3f78;
+      --orange: #ff5a1f;
+      --orange-dark: #e44e16;
+      --text: #111;
+      --line: rgba(0, 0, 0, 0.12);
+      --green: #25D366;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    body {
+      font-family: "Playfair Display", serif;
+      color: var(--text);
+      padding-bottom: 140px;
+      overflow-x: hidden;
+      background: #e8edf3;
+    }
+
+    /* ========================================
+       ORIGINALNA POZADINA SA ANIMACIJOM
+    ======================================== */
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background:
+        url("lady-justice-hero.webp")
+        center top / cover no-repeat;
+      animation: goddessReveal 1.35s ease-out both;
+      transform-origin: bottom right;
+    }
+
+    @keyframes goddessReveal {
+
+      0% {
+        transform: translate(120px, 140px) scale(1.12);
+        opacity: 0.82;
+      }
+
+      100% {
+        transform: translate(0, 0) scale(1);
+        opacity: 1;
+      }
+
+    }
+
+    /* ========================================
+       ORIGINALNO ZAGLAVLJE
+    ======================================== */
+
+    header {
+      position: sticky;
+      top: 0;
+      background: #fff;
+      border-bottom: 1px solid var(--line);
+      z-index: 1000;
+    }
+
+    .head {
+      max-width: 1150px;
+      margin: auto;
+      padding: 12px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-left: 12px;
+    }
+
+    .logo-box {
+      width: 72px;
+      height: 72px;
+      flex-shrink: 0;
+      background: var(--blue);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-box img {
+      width: 66px;
+      height: 66px;
+      object-fit: contain;
+    }
+
+    .brand-text .top {
+      font-size: 0.6rem;
+      color: #777;
+    }
+
+    .brand-text .main {
+      font-size: 0.76rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-right: 12px;
+    }
+
+    .donate-btn {
+      background: var(--orange);
+      color: #fff;
+      padding: 10px 20px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+
+    .donate-btn:hover {
+      background: var(--orange-dark);
+    }
+
+    /* ========================================
+       NAVIGACIONI MENI
+    ======================================== */
+
+    .menu {
+      position: relative;
+    }
+
+    .menu-btn {
+      width: 26px;
+      height: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      cursor: pointer;
+      background: transparent;
+      border: none;
+    }
+
+    .menu-btn span {
+      width: 100%;
+      height: 2px;
+      background: #000;
+    }
+
+    .dropdown {
+      position: absolute;
+      top: calc(100% + 10px);
+      right: 0;
+      background: #fff;
+      border: 1px solid var(--line);
+      display: none;
+      min-width: 270px;
+      max-width: 90vw;
+      max-height: 75vh;
+      overflow-y: auto;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    .menu.open .dropdown {
+      display: block;
+    }
+
+    .dropdown a {
+      display: block;
+      padding: 10px 14px;
+      font-size: 0.85rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .dropdown a:hover {
+      background: #f0f4f8;
+    }
+
+    .dropdown a.active {
+      font-weight: 700;
+      color: var(--blue);
+      background: #edf3fa;
+      border-left: 4px solid var(--orange);
+    }
+
+    /* ========================================
+       ORIGINALNI HERO I DUGMAD
+    ======================================== */
+
+    .hero-space {
+      height: 260px;
+    }
+
+    .top-buttons {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      margin-top: -80px;
+    }
+
+    .btn-lite {
+      background: #fff;
+      border: 1px solid rgba(10, 63, 120, 0.25);
+      padding: 12px 24px;
+      font-size: 0.85rem;
+      color: var(--blue);
+      font-weight: 600;
+    }
+
+    .btn-main {
+      background: var(--blue);
+      color: #fff;
+      padding: 16px 30px;
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
+
+    /* ========================================
+       DIGITALNA PRISTUPNICA
+    ======================================== */
+
+    .container {
+      max-width: 950px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    .application-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      box-shadow: 0 15px 45px rgba(0, 0, 0, 0.15);
+    }
+
+    .application-header {
+      background: var(--blue);
+      color: #fff;
+      padding: 35px 20px;
+      text-align: center;
+      border-bottom: 5px solid var(--orange);
+    }
+
+    .application-logo {
+      width: 95px;
+      height: 95px;
+      object-fit: contain;
+      margin-bottom: 15px;
+    }
+
+    .organization-name {
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+
+    .application-header h1 {
+      font-size: clamp(1.3rem, 4vw, 1.9rem);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .application-header p {
+      font-size: 0.85rem;
+      line-height: 1.8;
+      color: #e3eaf3;
+    }
+
+    .organization-data {
+      background: #f4f7fa;
+      padding: 20px;
+      text-align: center;
+      font-size: 0.78rem;
+      line-height: 1.8;
+      overflow-wrap: anywhere;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .form-content {
+      padding: 30px;
+    }
+
+    .intro {
+      font-size: 0.95rem;
+      line-height: 1.8;
+      margin-bottom: 25px;
+    }
+
+    .section-title {
+      color: var(--blue);
+      font-size: 1.15rem;
+      font-weight: 600;
+      padding-bottom: 10px;
+      margin: 30px 0 20px;
+      border-bottom: 2px solid var(--orange);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .full-width {
+      grid-column: 1 / -1;
+    }
+
+    .form-group label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--blue);
+    }
+
+    .required {
+      color: #b91c1c;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #ccd4df;
+      border-radius: 3px;
+      background: #fafbfd;
+      font-family: inherit;
+      font-size: 16px;
+      color: #111;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: 2px solid var(--blue);
+      outline-offset: 2px;
+      background: #fff;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 110px;
+    }
+
+    fieldset {
+      border: none;
+      min-width: 0;
+      margin: 20px 0;
+    }
+
+    legend {
+      font-weight: 600;
+      color: var(--blue);
+      margin-bottom: 12px;
+    }
+
+    .choices {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .choice {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px;
+      border: 1px solid #dbe2ea;
+      background: #f7f9fc;
+      font-size: 0.88rem;
+      line-height: 1.6;
+      cursor: pointer;
+    }
+
+    .choice input {
+      width: 19px;
+      height: 19px;
+      flex-shrink: 0;
+      margin-top: 3px;
+      accent-color: var(--blue);
+    }
+
+    .choice:hover {
+      border-color: var(--blue);
+    }
+
+    .small-note {
+      font-size: 0.78rem;
+      color: #555;
+      line-height: 1.7;
+      margin-top: 8px;
+    }
+
+    /* ========================================
+       CLANOVI PRISTUPNICE
+    ======================================== */
+
+    .legal-intro {
+      font-size: 0.85rem;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    details {
+      border: 1px solid #dbe2ea;
+      margin-bottom: 10px;
+      background: #fff;
+    }
+
+    summary {
+      background: #f0f4f9;
+      padding: 16px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--blue);
+      cursor: pointer;
+    }
+
+    details[open] summary {
+      background: var(--blue);
+      color: #fff;
+    }
+
+    .article-body {
+      padding: 20px;
+      font-size: 0.87rem;
+      line-height: 1.85;
+    }
+
+    .article-body p {
+      margin-bottom: 12px;
+    }
+
+    .article-body h3 {
+      color: var(--blue);
+      font-size: 0.95rem;
+      margin: 18px 0 10px;
+    }
+
+    .article-body ol {
+      padding-left: 22px;
+      margin-bottom: 15px;
+    }
+
+    .article-body li {
+      margin-bottom: 9px;
+    }
+
+    /* ========================================
+       ZASTITA PODATAKA
+    ======================================== */
+
+    .privacy-box {
+      background: #eef4fa;
+      border-left: 4px solid var(--blue);
+      padding: 20px;
+      margin: 25px 0;
+      font-size: 0.85rem;
+      line-height: 1.8;
+      overflow-wrap: anywhere;
+    }
+
+    .privacy-box h3 {
+      color: var(--blue);
+      margin-bottom: 10px;
+    }
+
+    .privacy-box p {
+      margin-bottom: 10px;
+    }
+
+    .privacy-box a {
+      text-decoration: underline;
+      color: var(--blue);
+    }
+
+    /* ========================================
+       IZJAVA I ELEKTRONSKA POTVRDA
+    ======================================== */
+
+    .declaration {
+      padding: 20px;
+      background: #f7f9fc;
+      border: 1px solid #dbe2ea;
+      font-size: 0.9rem;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    .confirmation {
+      margin: 12px 0;
+    }
+
+    .signature-area {
+      margin-top: 25px;
+      padding: 20px;
+      border: 1px solid #dbe2ea;
+      background: #fafbfd;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 20px;
+      margin-top: 25px;
+      background: var(--blue);
+      border: none;
+      color: #fff;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .submit-btn:hover:not(:disabled) {
+      background: var(--orange);
+    }
+
+    .submit-btn:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    .status {
+      padding: 15px;
+      margin-top: 15px;
+      font-size: 0.85rem;
+      line-height: 1.7;
+      text-align: center;
+      background: #f4f7fa;
+    }
+
+    .status.success {
+      color: #166534;
+      background: #ecfdf3;
+    }
+
+    .status.error {
+      color: #991b1b;
+      background: #fef2f2;
+    }
+
+    .application-footer {
+      background: var(--blue);
+      color: #fff;
+      padding: 25px 15px;
+      text-align: center;
+      font-size: 0.75rem;
+      line-height: 1.8;
+      overflow-wrap: anywhere;
+    }
+
+    /* ========================================
+       ORIGINALNE DRUSTVENE MREZE
+    ======================================== */
+
+    .social-bar {
+      position: fixed;
+      right: -80px;
+      bottom: 120px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 9999;
+      transition: 0.6s;
+      opacity: 0;
+    }
+
+    .social-bar.show {
+      right: 12px;
+      opacity: 1;
+    }
+
+    .social-bar a {
+      width: 44px;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #fff;
+      border: 1px solid var(--line);
+    }
+
+    .social-bar img {
+      width: 20px;
+    }
+
+    /* ========================================
+       ORIGINALNO WHATSAPP DUGME
+    ======================================== */
+
+    .wa-btn {
+      position: fixed;
+      right: -220px;
+      bottom: 50px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 14px;
+      background: var(--green);
+      color: #fff;
+      font-size: 0.8rem;
+      font-weight: 600;
+      border-radius: 40px;
+      box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+      transition: 0.6s;
+      z-index: 10000;
+    }
+
+    .wa-btn.show {
+      right: 12px;
+    }
+
+    .wa-btn img {
+      width: 22px;
+      filter: brightness(0) invert(1);
+    }
+
+    /* ========================================
+       PRILAGODJAVANJE MOBILNIM TELEFONIMA
+    ======================================== */
+
+    @media (max-width: 650px) {
+
+      .head {
+        padding: 10px 0;
+      }
+
+      .brand {
+        gap: 7px;
+        padding-left: 8px;
+      }
+
+      .logo-box {
+        width: 50px;
+        height: 50px;
+      }
+
+      .logo-box img {
+        width: 46px;
+        height: 46px;
+      }
+
+      .brand-text .main {
+        font-size: 0.65rem;
+      }
+
+      .brand-text .top {
+        font-size: 0.55rem;
+      }
+
+      .nav-right {
+        gap: 10px;
+        padding-right: 10px;
+      }
+
+      .donate-btn {
+        padding: 9px 10px;
+        font-size: 0.65rem;
+      }
+
+      .hero-space {
+        height: 220px;
+      }
+
+      .container {
+        padding: 10px;
+      }
+
+      .form-content {
+        padding: 18px;
+      }
+
+      .form-grid,
+      .choices {
+        grid-template-columns: 1fr;
+      }
+
+      .application-header {
+        padding: 25px 15px;
+      }
+
+      .social-bar {
+        position: static;
+        flex-direction: row;
+        justify-content: center;
+        margin: 25px 0;
+        opacity: 1;
+      }
+
+      .wa-btn {
+        bottom: 15px;
+      }
+
+      .article-body {
+        padding: 15px;
+      }
+
+    }
+
+    @media (max-width: 360px) {
+
+      .brand-text .main {
+        white-space: normal;
+      }
+
+      .nav-right {
+        gap: 6px;
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before {
+        animation: none !important;
+        transition: none !important;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ======================================
+       ORIGINALNO ZAGLAVLJE SA LOGOTIPOM
+  ======================================= -->
+
+  <header lang="sr-Cyrl-RS">
+
+    <div class="head">
+
+      <a href="index.html" class="brand">
+
+        <div class="logo-box">
+
+          <img src="logo-white.png"
+               alt="IKSAN – Snaga pravde">
+
+        </div>
+
+        <div class="brand-text">
+
+          <div class="top">
+            Удружење грађана
+          </div>
+
+          <div class="main">
+            Иксан Снага правде
+          </div>
+
+        </div>
+
+      </a>
+
+      <div class="nav-right">
+
+        <a href="doniraj.html" class="donate-btn">
+          ДОНИРАЈ
+        </a>
+
+        <div class="menu" id="menu">
+
+          <button type="button"
+                  class="menu-btn"
+                  aria-label="Отвори мени"
+                  aria-expanded="false"
+                  aria-controls="navigation">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+          </button>
+
+          <nav class="dropdown" id="navigation">
+
+            <a href="index.html">
+              <b>ПОЧЕТНА</b>
+            </a>
+
+            <a href="scanner.html">
+              <b>СКЕНЕР СВИХ НАСЛОВА</b>
+            </a>
+
+            <a href="kontakt.html">Контакт</a>
+
+            <a href="onama.html">О нама</a>
+
+            <a href="oblasti.html">Области деловања</a>
+
+            <a href="ciljevi.html">Стратешки циљеви</a>
+
+            <a href="inicijative.html">
+              Захтеви – закони – предмети
+            </a>
+
+            <a href="doniraj.html">Донирај</a>
+
+            <a href="prikljucise.html">Прикључи се</a>
+
+            <a href="pristupnica.html"
+               class="active"
+               aria-current="page">
+
+              ДИГИТАЛНА ПРИСТУПНИЦА
+
+            </a>
+
+            <a href="prijavi.html">Представка грађанина</a>
+
+            <a href="ukidanjeizvrsitelja.html">
+              Реформа извршења
+            </a>
+
+            <a href="porekloimovine.html">Мере уштеде</a>
+
+            <a href="sudpravda.html">Реформа судства</a>
+
+            <a href="radnicipreduzetnici.html">
+              Права радника
+            </a>
+
+            <a href="pravicna-konkurencija.html">
+              Заштита предузетника
+            </a>
+
+            <a href="uradili.html">Шта смо урадили</a>
+
+          </nav>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </header>
+
+  <!-- ORIGINALNI HERO PROSTOR -->
+
+  <div class="hero-space"></div>
+
+  <div class="top-buttons" lang="sr-Cyrl-RS">
+
+    <a href="inicijative.html" class="btn-lite">
+      ЗАКОНИ И ПРОПИСИ
+    </a>
+
+    <a href="prijavi.html" class="btn-main">
+      ПРЕДСТАВКА ГРАЂАНИНА
+    </a>
+
+  </div>
+
+  <!-- ======================================
+       POCETAK DIGITALNE PRISTUPNICE
+  ======================================= -->
+
+  <main class="container">
+
+    <div class="application-card">
+
+      <div class="application-header">
+
+        <img src="logo-white.png"
+             class="application-logo"
+             alt="Logo Udruženja IKSAN">
+
+        <div class="organization-name">
+          UDRUŽENJE GRAĐANA IKSAN – SNAGA PRAVDE
+        </div>
+
+        <h1>
+          DIGITALNA PRISTUPNICA I IZJAVA O ANGAŽOVANJU
+        </h1>
+
+        <p>
+          Pridružite se našem udruženju.
+          <br>
+          Vaše vreme, znanje i angažovanje mogu
+          doprineti ostvarivanju zajedničkih ciljeva.
+        </p>
+
+      </div>
+
+      <div class="organization-data">
+
+        <strong>
+          UDRUŽENJE GRAĐANA IKSAN – SNAGA PRAVDE
+        </strong>
+
+        <br>
+
+        Sedište: Vojvode Stepe 127, sprat II,
+        stan 7, Voždovac, Beograd
+
+        <br>
+
+        Telefon: +381 66 585 77 07
+
+        <br>
+
+        E-pošta: iksan.snaga.pravde@gmail.com
+
+        <br>
+
+        MB: 28406312 | PIB: 115357260
+
+        <br>
+
+        www.snagapravde.rs
+
+        <br>
+
+        Neprofitna, humanitarna i nevladina
+        organizacija (NVO)
+
+      </div>
+
+      <div class="form-content">
+
+        <p class="intro">
+
+          Popunjavanjem ove pristupnice podnosite
+          zahtev za članstvo ili dobrovoljno angažovanje
+          u Udruženju IKSAN – SNAGA PRAVDE.
+
+          Angažovanje se ostvaruje u skladu sa vašim
+          vremenom, mogućnostima, interesovanjima
+          i sposobnostima.
+
+        </p>
+
+        <p class="small-note">
+          Polja označena zvezdicom (*) su obavezna.
+        </p>
+
+        <form id="applicationForm" method="POST">
+
+          <!-- LICNI PODACI -->
+
+          <h2 class="section-title">
+            01 — Lični i kontakt podaci
+          </h2>
+
+          <div class="form-grid">
+
+            <div class="form-group full-width">
+
+              <label for="fullName">
+                Ime i prezime
+                <span class="required">*</span>
+              </label>
+
+              <input type="text"
+                     id="fullName"
+                     name="Ime i prezime"
+                     autocomplete="name"
+                     maxlength="150"
+                     required>
+
+            </div>
+
+            <div class="form-group full-width">
+
+              <label for="address">
+                Adresa stanovanja
+              </label>
+
+              <input type="text"
+                     id="address"
+                     name="Adresa"
+                     autocomplete="street-address"
+                     maxlength="200">
+
+            </div>
+
+            <div class="form-group">
+
+              <label for="city">
+                Grad / opština
+                <span class="required">*</span>
+              </label>
+
+              <input type="text"
+                     id="city"
+                     name="Grad ili opstina"
+                     autocomplete="address-level2"
+                     maxlength="100"
+                     required>
+
+            </div>
+
+            <div class="form-group">
+
+              <label for="district">
+                Okrug / područje delovanja
+              </label>
+
+              <input type="text"
+                     id="district"
+                     name="Okrug"
+                     maxlength="100">
+
+            </div>
+
+            <div class="form-group">
+
+              <label for="phone">
+                Telefon
+                <span class="required">*</span>
+              </label>
+
+              <input type="tel"
+                     id="phone"
+                     name="Telefon"
+                     autocomplete="tel"
+                     placeholder="+381"
+                     maxlength="30"
+                     required>
+
+            </div>
+
+            <div class="form-group">
+
+              <label for="email">
+                E-pošta
+              </label>
+
+              <input type="email"
+                     id="email"
+                     name="email"
+                     autocomplete="email"
+                     maxlength="150">
+
+            </div>
+
+          </div>
+
+          <!-- STATUS ANGAZOVANJA -->
+
+          <h2 class="section-title">
+            02 — Željeni status
+          </h2>
+
+          <fieldset>
+
+            <legend>
+              Izaberite željeni oblik angažovanja *
+            </legend>
+
+            <div class="choices">
+
+              <label class="choice">
+
+                <input type="radio"
+                       name="Status"
+                       value="Aktivista - volonter"
+                       required>
+
+                Aktivista – volonter
+
+              </label>
+
+              <label class="choice">
+
+                <input type="radio"
+                       name="Status"
+                       value="Clan Udruzenja">
+
+                Član Udruženja
+
+              </label>
+
+              <label class="choice">
+
+                <input type="radio"
+                       name="Status"
+                       value="Saradnik Udruzenja">
+
+                Saradnik Udruženja
+
+              </label>
+
+            </div>
+
+          </fieldset>
+
+          <!-- OBLASTI ANGAZOVANJA -->
+
+          <h2 class="section-title">
+            03 — Oblasti interesovanja i angažovanja
+          </h2>
+
+          <fieldset>
+
+            <legend>
+              Možete označiti više ponuđenih aktivnosti
+            </legend>
+
+            <div class="choices">
+
+              <label class="choice">
+
+                <input type="checkbox"
+                       name="Oblasti"
+                       value="Tribine i javni skupovi">
+
+                Prisustvovanje tribinama i javnim skupovima
+
+              </label>
+
+              <label class="choice">
+
+                <input type="checkbox"
+                       name="Oblasti"
+                       value="Posmatracke i slusalacke aktivnosti">
+
+                Posmatračke i slušalačke aktivnosti
+
+              </label>
+
+              <label class="choice">
+
+                <input type="checkbox"
+                       name="Oblasti"
+                       value="Organizaciona podrska">
+
+                Organizacione i logističke aktivnosti
+
+              </label>
+
+              <label class="choice">
+
+                <input type="checkbox"
+                       name="Oblasti"
+                       value="Istrazivacki rad">
+
+                Istraživački i dokumentacioni rad
+
+              </label>
+
+              <label class="choice">
+
+                <input type="checkbox"
+                       name="Oblasti"
+                       value="Ljudska i gradjanska prava">
+
+                Zaštita ljudskih i građanskih prava
+
+              </label>
+
+              <label class="choice">
+
+                <input type="checkbox"
+                       name="Oblasti"
+                       value="Borba protiv korupcije">
+
+                Borba protiv korupcije
+
+              </label>
+
+              <label class="choice">
+
+                <input type="checkbox"
+                       name="Oblasti"
+                       value="Humanitarni rad">
+
+                Humanitarni rad
+
+              </label>
+
+              <label class="choice">
+
+                <input type="checkbox"
+                       name="Oblasti"
+                       value="Edukativne aktivnosti">
+
+                Edukativne aktivnosti
+
+              </label>
+
+              <label class="choice">
+
+                <input type="checkbox"
+                       name="Oblasti"
+                       value="Tehnicka i administrativna podrska">
+
+                Tehnička i administrativna podrška
+
+              </label>
+
+              <label class="choice">
+
+                <input type="checkbox"
+                       name="Oblasti"
+                       value="Druge statutarne aktivnosti">
+
+                Druge statutarne aktivnosti
+
+              </label>
+
+            </div>
+
+          </fieldset>
+
+          <!-- KOORDINATOR -->
+
+          <h2 class="section-title">
+            04 — Koordinator i dodatne informacije
+          </h2>
+
+          <div class="form-grid">
+
+            <div class="form-group full-width">
+
+              <label for="coordinator">
+
+                Ime i prezime koordinatora
+                koji vas je uputio
+
+              </label>
+
+              <input type="text"
+                     id="coordinator"
+                     name="Koordinator"
+                     placeholder="Nije obavezno"
+                     maxlength="150">
+
+            </div>
+
+            <div class="form-group full-width">
+
+              <label for="notes">
+                Dodatne napomene
+              </label>
+
+              <textarea id="notes"
+                        name="Napomene"
+                        maxlength="1000"
+                        placeholder="Kako biste želeli da doprinesete radu Udruženja?"></textarea>
+
+              <p class="small-note">
+
+                Ne unosite JMBG, brojeve ličnih dokumenata,
+                zdravstvene podatke ili druge osetljive
+                podatke o sebi ili drugim licima.
+
+              </p>
+
+            </div>
+
+          </div>
+
+          <!-- ==================================
+               SVI CLANOVI PRISTUPNICE
+          =================================== -->
+
+          <h2 class="section-title">
+            05 — Odredbe pristupnice
+          </h2>
+
+          <p class="legal-intro">
+
+            Pre podnošenja pristupnice pročitajte
+            sve navedene članove. Klikom na naslov
+            možete otvoriti sadržaj svakog člana.
+
+          </p>
+
+          <!-- CLAN 1 -->
+
+          <details>
+
+            <summary>
+              Član 1 – Pristupanje i angažovanje
+            </summary>
+
+            <div class="article-body">
+
+              <p>
+
+                Podnošenjem ove pristupnice imenovano
+                lice dobrovoljno podnosi zahtev za prijem
+                u članstvo, ukoliko je označeno ili ugovoreno
+                članstvo, odnosno za angažovanje u Udruženju
+                IKSAN – SNAGA PRAVDE, i prihvata njegove
+                statutarne ciljeve, interne akte i pravila
+                delovanja.
+
+              </p>
+
+              <p>
+
+                O prijemu odlučuje nadležni organ
+                prema Statutu.
+
+              </p>
+
+              <p>
+
+                Volontersko angažovanje ne zasniva radni
+                odnos niti pravo na zaradu, uz očuvanje
+                zakonskih prava volontera i zaključenje
+                posebnog ugovora kada je propisan.
+
+              </p>
+
+            </div>
+
+          </details>
+
+          <!-- CLAN 2 -->
+
+          <details>
+
+            <summary>
+              Član 2 – Uključivanje u aktivnosti i koordinacija
+            </summary>
+
+            <div class="article-body">
+
+              <p>
+
+                Po odobrenju Udruženja lice se uključuje
+                u odgovarajući tim i obavlja dogovorene
+                zadatke prema svojim sposobnostima
+                i raspoloživosti.
+
+              </p>
+
+              <p>
+
+                Ovlašćeni koordinator može uručiti
+                i primiti pristupnicu, organizovati
+                aktivnosti, raspoređivati odobrene
+                učesnike i davati zakonita uputstva.
+
+              </p>
+
+              <p>
+
+                Potvrda koordinatora predstavlja potvrdu
+                prijema obrasca, a ne odluku o članstvu.
+
+                Ova pristupnica sama po sebi ne daje
+                koordinatorska ili zastupnička ovlašćenja.
+
+              </p>
+
+            </div>
+
+          </details>
+
+          <!-- CLAN 3 -->
+
+          <details open>
+
+            <summary>
+              Član 3 – Delokrug rada i aktivnosti
+            </summary>
+
+            <div class="article-body">
+
+              <p>
+
+                Osnovni oblik angažovanja jeste delovanje
+                u svojstvu aktiviste – volontera Udruženja
+                IKSAN – SNAGA PRAVDE, na dobrovoljnoj osnovi,
+                u skladu sa ličnim mogućnostima, raspoloživim
+                vremenom, interesovanjima, sposobnostima
+                i statutarnim ciljevima Udruženja.
+
+              </p>
+
+              <h3>
+                I – Osnovne aktivnosti aktiviste – volontera
+              </h3>
+
+              <ol>
+
+                <li>
+
+                  Prisustvovanje tribinama, javnim raspravama,
+                  konferencijama, sastancima, edukacijama,
+                  seminarima i drugim skupovima od javnog
+                  i društvenog interesa.
+
+                </li>
+
+                <li>
+
+                  Učešće u organizacionom, posmatračkom,
+                  slušalačkom, informativnom i logističkom
+                  delu aktivnosti Udruženja.
+
+                </li>
+
+                <li>
+
+                  Učešće u pripremi, organizaciji i realizaciji
+                  javnih događaja, građanskih inicijativa,
+                  humanitarnih akcija i drugih programa.
+
+                </li>
+
+                <li>
+
+                  Praćenje društvenih događaja i ukazivanje
+                  Udruženju na probleme i pojave od javnog
+                  interesa.
+
+                </li>
+
+                <li>
+
+                  Promovisanje ciljeva i vrednosti Udruženja,
+                  ljudskih i građanskih prava, zakonitosti,
+                  transparentnosti, solidarnosti i odgovornosti.
+
+                </li>
+
+                <li>
+
+                  Informisanje građana o radu Udruženja
+                  i mogućnostima njihovog dobrovoljnog
+                  uključivanja u njegove aktivnosti.
+
+                </li>
+
+                <li>
+
+                  Pružanje organizacione, tehničke,
+                  administrativne, terenske i druge podrške,
+                  u skladu sa sopstvenim mogućnostima.
+
+                </li>
+
+                <li>
+
+                  Saradnja sa koordinatorima, članovima,
+                  volonterima, istraživačima i drugim
+                  angažovanim licima Udruženja.
+
+                </li>
+
+              </ol>
+
+              <h3>
+                II – Posebne istraživačke i dokumentacione aktivnosti
+              </h3>
+
+              <p>
+
+                U skladu sa dodeljenom funkcijom,
+                sposobnostima, interesovanjima i posebno
+                odobrenim zadacima, angažovano lice
+                može učestvovati u sledećim aktivnostima:
+
+              </p>
+
+              <ol>
+
+                <li>
+
+                  Prikupljanje, proveravanje i analiza
+                  informacija od javnog interesa.
+
+                </li>
+
+                <li>
+
+                  Istraživanje i dokumentovanje mogućih
+                  slučajeva korupcije, zloupotrebe položaja,
+                  sukoba interesa i drugih nepravilnosti.
+
+                </li>
+
+                <li>
+
+                  Analiza zakonito dostupnih podataka
+                  o imovini, poreklu imovine, poslovnim
+                  vezama i raspolaganju javnim sredstvima.
+
+                </li>
+
+                <li>
+
+                  Dokumentovanje mogućih povreda
+                  ljudskih i građanskih prava.
+
+                </li>
+
+                <li>
+
+                  Praćenje rada institucija, javnih
+                  funkcionera i aktivnosti od javnog interesa.
+
+                </li>
+
+                <li>
+
+                  Obavljanje razgovora i intervjua
+                  sa građanima i drugim izvorima informacija.
+
+                </li>
+
+                <li>
+
+                  Fotografisanje, audio i video-snimanje,
+                  terensko dokumentovanje i korišćenje
+                  savremenih tehničkih i digitalnih
+                  sredstava, u skladu sa zakonom.
+
+                </li>
+
+                <li>
+
+                  Izrada istraživačkih izveštaja
+                  i dostavljanje prikupljenog materijala
+                  Udruženju radi dalje analize i eventualnog
+                  obraćanja nadležnim institucijama.
+
+                </li>
+
+              </ol>
+
+              <h3>
+                III – Dobrovoljnost i način angažovanja
+              </h3>
+
+              <p>
+
+                Angažovano lice može učestvovati i u
+                humanitarnim, edukativnim, građanskim,
+                organizacionim, informativnim i drugim
+                statutarnim aktivnostima Udruženja.
+
+              </p>
+
+              <p>
+
+                Učešće u aktivnostima zasniva se na
+                načelu dobrovoljnosti, bez obaveze stalnog
+                prisustva ili unapred utvrđenog radnog
+                vremena, uz uvažavanje privatnih, porodičnih,
+                poslovnih i drugih obaveza angažovanog lica.
+
+              </p>
+
+              <p>
+
+                Angažovano lice nije dužno da učestvuje
+                u svim navedenim aktivnostima, već se
+                uključuje prema svojim mogućnostima
+                i dogovoru sa ovlašćenim koordinatorom
+                ili nadležnim licem Udruženja, uz poštovanje
+                zakona, Statuta i internih akata Udruženja.
+
+              </p>
+
+            </div>
+
+          </details>
+
+          <!-- CLAN 4 -->
+
+          <details>
+
+            <summary>
+              Član 4 – Profesionalno ponašanje i zaštita podataka
+            </summary>
+
+            <div class="article-body">
+
+              <p>
+
+                Angažovano lice je dužno da postupa
+                zakonito, savesno, odgovorno, nepristrasno
+                i profesionalno, uz poštovanje ljudskog
+                dostojanstva, privatnosti, pretpostavke
+                nevinosti i zaštite podataka o ličnosti.
+
+              </p>
+
+              <p>
+
+                Prikupljene fotografije, snimke,
+                dokumentaciju i druge informacije dostavlja
+                Udruženju, koje odlučuje o njihovoj daljoj
+                obradi, čuvanju i eventualnom objavljivanju.
+
+              </p>
+
+              <p>
+
+                Prilikom objavljivanja primenjuju se
+                odgovarajuće mere zaštite privatnosti,
+                uključujući zamagljivanje lica, registarskih
+                tablica, ličnih dokumenata i drugih
+                identifikacionih podataka, kada je to potrebno.
+
+              </p>
+
+              <p>
+
+                Angažovano lice je dužno da čuva poverljivost
+                izvora i interne dokumentacije i da bez
+                odobrenja ne objavljuje rezultate istraživanja
+                u ime Udruženja, ne dovodeći u pitanje svoja
+                zakonska prava na prijavljivanje nezakonitosti.
+
+              </p>
+
+              <p>
+
+                <strong>
+                  Obaveza Udruženja:
+                </strong>
+
+                Udruženje IKSAN – SNAGA PRAVDE,
+                kao rukovalac podacima o ličnosti,
+                obavezuje se da obezbedi zakonitost obrade,
+                poverljivost i odgovarajuću zaštitu ličnih
+                podataka pristupnika od zloupotrebe,
+                neovlašćenog pristupa i otkrivanja,
+                u skladu sa članom 5. stav 1. tačka 6)
+                i članovima 41. i 50. Zakona o zaštiti
+                podataka o ličnosti
+                („Sl. glasnik RS“, br. 87/2018).
+
+              </p>
+
+            </div>
+
+          </details>
+
+          <!-- CLAN 5 -->
+
+          <details>
+
+            <summary>
+              Član 5 – Korišćenje identifikacione kartice
+            </summary>
+
+            <div class="article-body">
+
+              <p>
+
+                Identifikaciona kartica potvrđuje pripadnost
+                Udruženju i funkciju navedenu na kartici.
+
+              </p>
+
+              <p>
+
+                Nosilac je dužan da karticu koristi
+                odgovorno, isključivo u okviru odobrenih
+                aktivnosti Udruženja, bez zloupotrebe,
+                lažnog predstavljanja, vršenja pritiska,
+                zastrašivanja ili ostvarivanja lične koristi.
+
+              </p>
+
+              <p>
+
+                Kartica ne predstavlja službenu legitimaciju
+                državnog organa i ne daje nosiocu policijska,
+                inspekcijska niti druga posebna zakonska
+                ovlašćenja.
+
+              </p>
+
+              <p>
+
+                Kartica ostaje vlasništvo Udruženja
+                i mora se vratiti na njegov zahtev,
+                po isteku važenja ili prestanku angažovanja.
+
+              </p>
+
+              <p>
+
+                Izdavanje kartice vrši se naknadno,
+                nakon odgovarajućeg odobrenja Udruženja.
+
+              </p>
+
+            </div>
+
+          </details>
+
+          <!-- CLAN 6 -->
+
+          <details>
+
+            <summary>
+              Član 6 – Lična odgovornost
+            </summary>
+
+            <div class="article-body">
+
+              <p>
+
+                Angažovano lice snosi ličnu odgovornost,
+                u skladu sa zakonom, za protivpravne
+                postupke, prekoračenje poverenih zadataka,
+                zloupotrebu identifikacione kartice
+                i samoinicijativno delovanje izvan
+                odobrenog delokruga rada.
+
+              </p>
+
+              <p>
+
+                Za štetu koju takvim postupanjem
+                prouzrokuje sebi, Udruženju ili trećim
+                licima, angažovano lice odgovara u skladu
+                sa važećim propisima Republike Srbije.
+
+              </p>
+
+              <p>
+
+                Udruženje zadržava pravo da obustavi
+                angažovanje, povuče identifikacionu
+                karticu i zahteva naknadu prouzrokovane
+                štete kada su za to ispunjeni zakonski uslovi.
+
+              </p>
+
+              <p>
+
+                Ova izjava ne isključuje odgovornost
+                Udruženja propisanu zakonom.
+
+              </p>
+
+              <p>
+
+                Podaci iz pristupnica koriste se za obradu
+                zahteva, evidenciju i organizaciju angažovanja,
+                uz ograničen pristup ovlašćenih lica
+                i čuvanje prema zakonu.
+
+              </p>
+
+              <p>
+
+                Koordinator ne sme koristiti podatke
+                za privatne svrhe niti zadržavati
+                neovlašćene kopije.
+
+              </p>
+
+            </div>
+
+          </details>
+
+          <!-- CLAN 7 -->
+
+          <details>
+
+            <summary>
+              Član 7 – Završna izjava i elektronska potvrda
+            </summary>
+
+            <div class="article-body">
+
+              <p>
+
+                Elektronskom potvrdom izjavljujem
+                da dobrovoljno prihvatam navedene zadatke,
+                pravila i granice delovanja.
+
+              </p>
+
+              <p>
+
+                Angažovanje mogu prekinuti u skladu
+                sa zakonom i primenljivim aktima Udruženja.
+
+              </p>
+
+              <p>
+
+                Unošenjem imena i prezimena i označavanjem
+                odgovarajućih polja potvrđujem podnošenje
+                zahteva i prihvatanje odredaba pristupnice.
+
+              </p>
+
+              <p>
+
+                Elektronska potvrda ne predstavlja
+                kvalifikovani elektronski potpis niti
+                zamenjuje posebne ugovore i dokumente
+                kada je njihovo zaključenje propisano zakonom.
+
+              </p>
+
+              <p>
+
+                Podnošenje digitalne pristupnice ne znači
+                automatski prijem u članstvo niti izdavanje
+                identifikacione kartice.
+
+              </p>
+
+              <p>
+
+                O prijemu i odobrenju angažovanja
+                odlučuje nadležni organ Udruženja,
+                u skladu sa Statutom i internim aktima.
+
+              </p>
+
+            </div>
+
+          </details>
+
+          <!-- ZASTITA PODATAKA -->
+
+          <h2 class="section-title">
+            06 — Zaštita podataka o ličnosti
+          </h2>
+
+          <div class="privacy-box">
+
+            <h3>
+              Obaveštenje o obradi podataka
+            </h3>
+
+            <p>
+
+              Rukovalac podacima je Udruženje građana
+              IKSAN – SNAGA PRAVDE, Vojvode Stepe 127,
+              Voždovac, Beograd.
+
+            </p>
+
+            <p>
+
+              Podaci se prikupljaju radi obrade zahteva
+              za članstvo ili angažovanje, komunikacije
+              sa pristupnikom, vođenja odgovarajuće
+              evidencije i organizovanja aktivnosti.
+
+            </p>
+
+            <p>
+
+              Udruženje je dužno da obezbedi odgovarajuće
+              tehničke i organizacione mere zaštite
+              podataka o ličnosti.
+
+            </p>
+
+            <p>
+
+              Pristupnik ima pravo da, pod zakonskim
+              uslovima, zahteva pristup podacima,
+              ispravku, brisanje, ograničenje obrade
+              i ostvarivanje drugih prava propisanih zakonom.
+
+            </p>
+
+            <p>
+
+              Zahtev za ostvarivanje prava može se
+              dostaviti na adresu:
+
+              <br>
+
+              <a href="mailto:iksan.snaga.pravde@gmail.com">
+                iksan.snaga.pravde@gmail.com
+              </a>
+
+            </p>
+
+            <p>
+
+              Pristupnik ima pravo da podnese pritužbu
+              Povereniku za informacije od javnog značaja
+              i zaštitu podataka o ličnosti.
+
+            </p>
+
+            <p>
+
+              <a href="https://www.poverenik.rs/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+
+                www.poverenik.rs
+
+              </a>
+
+            </p>
+
+            <p id="privacyPending">
+
+              <strong>
+
+                Obrazac je trenutno u pripremi.
+                Potpuno obaveštenje o obradi podataka,
+                pravnom osnovu, rokovima čuvanja,
+                primaocima i eventualnom prenosu podataka
+                biće objavljeno pre aktiviranja slanja.
+
+              </strong>
+
+            </p>
+
+          </div>
+
+          <!-- ZAVRSNA IZJAVA -->
+
+          <h2 class="section-title">
+            07 — Izjava pristupnika
+          </h2>
+
+          <div class="declaration">
+
+            Dobrovoljno podnosim zahtev za članstvo
+            odnosno angažovanje u Udruženju IKSAN –
+            SNAGA PRAVDE.
+
+            Potvrđujem da su podaci koje sam uneo/la
+            tačni i da sam upoznat/a sa pravilima,
+            pravima, obavezama i granicama delovanja
+            u okviru Udruženja.
+
+          </div>
+
+          <label class="choice confirmation">
+
+            <input type="checkbox"
+                   name="Prihvatanje pristupnice"
+                   value="DA"
+                   required>
+
+            Pročitao/la sam i prihvatam svih sedam
+            članova pristupnice. *
+
+          </label>
+
+          <label class="choice confirmation">
+
+            <input type="checkbox"
+                   name="Upoznatost sa obradom podataka"
+                   value="DA"
+                   required>
+
+            Pročitao/la sam obaveštenje o obradi
+            i zaštiti podataka o ličnosti. *
+
+          </label>
+
+          <div class="signature-area">
+
+            <div class="form-grid">
+
+              <div class="form-group full-width">
+
+                <label for="signature">
+
+                  Elektronska potvrda – ime i prezime
+                  <span class="required">*</span>
+
+                </label>
+
+                <input type="text"
+                       id="signature"
+                       name="Elektronska potvrda"
+                       placeholder="Unesite svoje puno ime i prezime"
+                       maxlength="150"
+                       required>
+
+              </div>
+
+              <div class="form-group">
+
+                <label for="submissionDate">
+                  Datum podnošenja
+                </label>
+
+                <input type="date"
+                       id="submissionDate"
+                       name="Datum podnosenja"
+                       readonly>
+
+              </div>
+
+              <div class="form-group">
+
+                <label for="submissionPlace">
+                  Mesto podnošenja *
+                </label>
+
+                <input type="text"
+                       id="submissionPlace"
+                       name="Mesto podnosenja"
+                       maxlength="100"
+                       required>
+
+              </div>
+
+            </div>
+
+            <p class="small-note">
+
+              Elektronska potvrda predstavlja izjavu
+              pristupnika, a ne kvalifikovani elektronski potpis.
+
+            </p>
+
+          </div>
+
+          <!-- TEHNICKI PODACI O PRIJAVI -->
+
+          <input type="hidden"
+                 name="_subject"
+                 value="NOVA DIGITALNA PRISTUPNICA - IKSAN">
+
+          <input type="hidden"
+                 name="Verzija pristupnice"
+                 value="1.0">
+
+          <input type="hidden"
+                 id="submissionTime"
+                 name="Vreme podnosenja">
+
+          <!-- DODATNA ZASTITA OD SPAM PRIJAVA -->
+
+          <div hidden>
+
+            <input type="text"
+                   name="_gotcha"
+                   tabindex="-1"
+                   autocomplete="off">
+
+          </div>
+
+          <!-- DUGME ZA SLANJE -->
+
+          <button type="submit"
+                  id="submitButton"
+                  class="submit-btn"
+                  disabled>
+
+            POŠALJI DIGITALNU PRISTUPNICU
+
+          </button>
+
+          <div id="formStatus"
+               class="status"
+               role="status"
+               aria-live="polite">
+
+            Elektronsko podnošenje pristupnice
+            trenutno nije aktivirano.
+
+          </div>
+
+          <noscript>
+
+            Za elektronsko podnošenje pristupnice
+            potrebno je omogućiti JavaScript.
+
+          </noscript>
+
+        </form>
+
+      </div>
+
+      <!-- PODNOZJE PRISTUPNICE -->
+
+      <div class="application-footer">
+
+        <strong>
+          IKSAN – SNAGA PRAVDE
+        </strong>
+
+        <br>
+
+        Zakonitost • Pravda • Odgovornost • Solidarnost
+
+        <br>
+
+        www.snagapravde.rs
+
+        <br>
+
+        iksan.snaga.pravde@gmail.com
+
+        <br>
+
+        © <span id="currentYear"></span>
+        IKSAN – SNAGA PRAVDE
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- ======================================
+       ORIGINALNE DRUSTVENE MREZE
+  ======================================= -->
+
+  <div class="social-bar" id="socialBar">
+
+    <a href="https://www.tiktok.com/@snagapravde.rs"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="TikTok">
+
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/tiktok.svg"
+           alt="TikTok">
+
+    </a>
+
+    <a href="https://www.facebook.com/share/1Cg8eMT8Vz/"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Facebook">
+
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg"
+           alt="Facebook">
+
+    </a>
+
+    <a href="https://www.instagram.com/snagapravde.rs"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Instagram">
+
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg"
+           alt="Instagram">
+
+    </a>
+
+    <a href="https://youtube.com/@iksan.snaga.pravde"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="YouTube">
+
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/youtube.svg"
+           alt="YouTube">
+
+    </a>
+
+  </div>
+
+  <!-- ORIGINALNO WHATSAPP DUGME -->
+
+  <a href="https://wa.me/381665857707"
+     class="wa-btn"
+     target="_blank"
+     rel="noopener noreferrer"
+     lang="sr-Cyrl-RS">
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+         alt="WhatsApp">
+
+    Пишите нам
+
+  </a>
+
+  <!-- ======================================
+       JAVASCRIPT
+  ======================================= -->
+
+  <script>
+
+    /* ======================================
+       OTVARANJE I ZATVARANJE MENIJA
+    ======================================= */
+
+    const menu = document.getElementById("menu");
+
+    const menuButton = menu.querySelector(".menu-btn");
+
+    function closeMenu() {
+
+      menu.classList.remove("open");
+
+      menuButton.setAttribute("aria-expanded", "false");
+
+    }
+
+    menuButton.addEventListener("click", function () {
+
+      const isOpen = menu.classList.toggle("open");
+
+      menuButton.setAttribute(
+        "aria-expanded",
+        String(isOpen)
+      );
+
+    });
+
+    document.addEventListener("click", function (event) {
+
+      if (!menu.contains(event.target)) {
+
+        closeMenu();
+
+      }
+
+    });
+
+    document.addEventListener("keydown", function (event) {
+
+      if (event.key === "Escape") {
+
+        closeMenu();
+
+      }
+
+    });
+
+    /* ======================================
+       ANIMACIJA DRUSTVENIH MREZA
+    ======================================= */
+
+    window.addEventListener("load", function () {
+
+      setTimeout(function () {
+
+        document
+          .getElementById("socialBar")
+          .classList.add("show");
+
+        document
+          .querySelector(".wa-btn")
+          .classList.add("show");
+
+      }, 400);
+
+    });
+
+    /* ======================================
+       AUTOMATSKI DATUM I GODINA
+    ======================================= */
+
+    const today = new Date();
+
+    const localDate =
+
+      today.getFullYear() + "-" +
+
+      String(today.getMonth() + 1).padStart(2, "0") + "-" +
+
+      String(today.getDate()).padStart(2, "0");
+
+    document.getElementById("submissionDate").value =
+      localDate;
+
+    document.getElementById("currentYear").textContent =
+      today.getFullYear();
+
+    /* ======================================
+       FORMSPREE - POVEZIVANJE SA EMAILOM
+
+       Ovde se naknadno unosi adresa obrasca
+       dobijena nakon registracije na Formspree.
+
+       Ne aktivirati dok nije objavljeno potpuno
+       obavestenje o obradi podataka.
+    ======================================= */
+
+    const FORM_ENDPOINT = "";
+
+    const PRIVACY_APPROVED = false;
+
+    const form =
+      document.getElementById("applicationForm");
+
+    const submitButton =
+      document.getElementById("submitButton");
+
+    const formStatus =
+      document.getElementById("formStatus");
+
+    const endpointValid =
+      /^https:\/\/formspree\.io\/f\/[a-zA-Z0-9]+$/
+        .test(FORM_ENDPOINT);
+
+    const formReady =
+      endpointValid && PRIVACY_APPROVED;
+
+    if (formReady) {
+
+      form.action = FORM_ENDPOINT;
+
+      submitButton.disabled = false;
+
+      formStatus.textContent =
+        "Popunite obavezna polja i pošaljite pristupnicu.";
+
+    }
+
+    /* ======================================
+       PROVERA ELEKTRONSKE POTVRDE
+    ======================================= */
+
+    const fullName =
+      document.getElementById("fullName");
+
+    const signature =
+      document.getElementById("signature");
+
+    function normalizeName(value) {
+
+      return value
+        .trim()
+        .replace(/\s+/g, " ")
+        .toLocaleLowerCase("sr-Latn");
+
+    }
+
+    function validateSignature() {
+
+      if (
+        normalizeName(fullName.value) !==
+        normalizeName(signature.value)
+      ) {
+
+        signature.setCustomValidity(
+          "Ime i prezime elektronske potvrde " +
+          "mora odgovarati imenu i prezimenu pristupnika."
+        );
+
+      } else {
+
+        signature.setCustomValidity("");
+
+      }
+
+    }
+
+    fullName.addEventListener(
+      "input",
+      validateSignature
+    );
+
+    signature.addEventListener(
+      "input",
+      validateSignature
+    );
+
+    /* ======================================
+       SLANJE DIGITALNE PRISTUPNICE
+    ======================================= */
+
+    form.addEventListener("submit", async function (event) {
+
+      event.preventDefault();
+
+      if (!formReady) {
+
+        formStatus.className = "status error";
+
+        formStatus.textContent =
+          "Slanje pristupnice još nije aktivirano.";
+
+        return;
+
+      }
+
+      validateSignature();
+
+      if (!form.reportValidity()) {
+
+        return;
+
+      }
+
+      document.getElementById("submissionTime").value =
+        new Date().toISOString();
+
+      submitButton.disabled = true;
+
+      submitButton.textContent =
+        "SLANJE PRISTUPNICE...";
+
+      formStatus.className = "status";
+
+      formStatus.textContent =
+        "Molimo sačekajte. Pristupnica se šalje.";
+
+      try {
+
+        const response = await fetch(FORM_ENDPOINT, {
+
+          method: "POST",
+
+          body: new FormData(form),
+
+          headers: {
+
+            "Accept": "application/json"
+
+          }
+
+        });
+
+        if (!response.ok) {
+
+          throw new Error("Pristupnica nije poslata.");
+
+        }
+
+        formStatus.className = "status success";
+
+        formStatus.textContent =
+
+          "Vaša pristupnica je uspešno poslata. " +
+
+          "Hvala vam na interesovanju za rad Udruženja " +
+
+          "IKSAN – SNAGA PRAVDE. " +
+
+          "Ovo je potvrda podnošenja zahteva, " +
+
+          "a ne automatskog prijema u članstvo.";
+
+        form.reset();
+
+        document.getElementById("submissionDate").value =
+          localDate;
+
+        signature.setCustomValidity("");
+
+        submitButton.textContent =
+          "PRISTUPNICA JE POSLATA";
+
+      } catch (error) {
+
+        formStatus.className = "status error";
+
+        formStatus.textContent =
+
+          "Nije potvrđeno uspešno slanje pristupnice. " +
+
+          "Proverite internet vezu ili kontaktirajte " +
+
+          "Udruženje pre ponovnog slanja.";
+
+        submitButton.disabled = false;
+
+        submitButton.textContent =
+          "POŠALJI DIGITALNU PRISTUPNICU";
+
+      }
+
+    });
+
+  </script>
+
+</body>
+
+</html>
+
