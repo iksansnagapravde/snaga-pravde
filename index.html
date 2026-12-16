@@ -1490,7 +1490,7 @@ header{
 
 }
 
-
+ 
 
 .info-toggle-text{
 
@@ -1501,6 +1501,47 @@ header{
   line-height:1.65;
 
 }
+
+ .info-toggle-text{
+  font-size:.86rem;
+  color:#666;
+  line-height:1.65;
+}
+
+/* DIGITALNA PRISTUPNICA */
+
+.btn-membership{
+  display:inline-flex;
+  flex-direction:column;
+  align-items:center;
+  gap:5px;
+  max-width:92%;
+  padding:16px 28px;
+  background:var(--orange);
+  color:#fff;
+  border-radius:4px;
+  text-align:center;
+  font-size:0.95rem;
+  font-weight:700;
+}
+
+.btn-membership small{
+  font-size:0.75rem;
+  font-weight:500;
+}
+
+.btn-membership:hover{
+  background:#c63d0c;
+}
+
+.dropdown a.membership-link{
+  color:#b53b0e;
+  font-weight:700;
+}
+
+</style>
+
+</head>
 
 </style>
 
@@ -1575,6 +1616,7 @@ header{
 <a href="inicijative.html">Захтеви – закони – предмети</a>
 <a href="doniraj.html">Донирај</a>
 <a href="prikljucise.html">Прикључи се</a>
+<a href="pristupnica.html" class="membership-link">Дигитална приступница</a>
 <a href="prijavi.html">Представка грађанина</a>
 <a href="ukidanjeizvrsitelja.html">Реформа извршења</a>
 <a href="porekloimovine.html">Мере уштеде</a>
@@ -1623,7 +1665,15 @@ header{
 
 
 
+  <!-- DIGITALNA PRISTUPNICA -->
 
+  <a href="pristupnica.html" class="btn-membership">
+
+    <span>ДИГИТАЛНА ПРИСТУПНИЦА</span>
+
+    <small>Постани активиста – волонтер</small>
+
+  </a>
 
 
 <a href="scanner.html" class="btn-scanner">
