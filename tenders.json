@@ -1,112 +1,35 @@
 [
   {
-    "winner": "RSD Ugovor se dodeljuje pr",
-    "accepted": 1200000.0,
-    "lowest": 3210.0,
-    "difference": 1196790.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 101872187,
-    "file": "documents/101872187_PPBOJP-2-02-795-1 Odluka o dodeli ugovora.pdf"
-  },
-  {
-    "winner": "RSD Ugovor se dodeljuje pr",
-    "accepted": 1666666.67,
-    "lowest": 5894.0,
-    "difference": 1660772.67,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 105750402,
-    "file": "documents/105750402_Odluka o dodeli ugovora za N087-2026 - Pranje veša.PDF"
-  },
-  {
     "winner": null,
-    "accepted": 18000000.0,
-    "lowest": 11120.0,
-    "difference": 17988880.0,
+    "accepted": 5000000.0,
+    "lowest": 12202.0,
+    "difference": 4987798.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 113147500,
-    "file": "documents/113147500_Odluka o dodeli ugovora.docx"
-  },
-  {
-    "winner": null,
-    "accepted": 18000000.0,
-    "lowest": 11120.0,
-    "difference": 17988880.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 103605787,
-    "file": "documents/103605787_Odluka o dodeli ugovora.docx"
-  },
-  {
-    "winner": null,
-    "accepted": 38597785.39,
-    "lowest": 11202.0,
-    "difference": 38586583.39,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 100959905,
-    "file": "documents/100959905_Odluka.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 18000000.0,
-    "lowest": 11120.0,
-    "difference": 17988880.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 100001716,
-    "file": "documents/100001716_Odluka o dodeli ugovora.docx"
-  },
-  {
-    "winner": null,
-    "accepted": 2449148.0,
-    "lowest": 5110.0,
-    "difference": 2444038.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 109868267,
-    "file": "documents/109868267_Odluka o dodeli ugovora.docx"
-  },
-  {
-    "winner": null,
-    "accepted": 400000.0,
-    "lowest": 11202.0,
-    "difference": 388798.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 109517009,
-    "file": "documents/109517009_Odluka.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 3000000.0,
-    "lowest": 1362.0,
-    "difference": 2998638.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 103920327,
-    "file": "documents/103920327_8. Odluka o dodeli ugovora.pdf"
+    "id": 107691843,
+    "file": "documents/107691843_Odluka o dodeli narudzbenice.pdf"
   },
   {
     "winner": "RSD Ugovor se dodeljuje pr",
-    "accepted": 1200000.0,
-    "lowest": 6035.0,
-    "difference": 1193965.0,
+    "accepted": 15012.0,
+    "lowest": 1110.0,
+    "difference": 13902.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 103312371,
-    "file": "documents/103312371_Odluka o dodeli ugovora 91.pdf"
+    "id": 101822498,
+    "file": "documents/101822498_Odluka o dodeli JN 145-2026.pdf"
+  },
+  {
+    "winner": "RSD Ugovor se dodeljuje pr",
+    "accepted": 15012.0,
+    "lowest": 1110.0,
+    "difference": 13902.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 107427806,
+    "file": "documents/107427806_Odluka o dodeli JN 145-2026.pdf"
   }
 ]
