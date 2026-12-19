@@ -1,6 +1,39 @@
 [
   {
     "winner": null,
+    "accepted": 726215.0,
+    "lowest": 6105.0,
+    "difference": 720110.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 103268925,
+    "file": "documents/103268925_Odluka o dodeli 2153-2026.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 6308000.0,
+    "lowest": 2202.0,
+    "difference": 6305798.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 104981225,
+    "file": "documents/104981225_Odluka o dodeli 2155-2026.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 68114419.59,
+    "lowest": 10202.0,
+    "difference": 68104217.59,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 107659818,
+    "file": "documents/107659818_Odluka o dodeli 2223-2026.pdf"
+  },
+  {
+    "winner": null,
     "accepted": 1398000.0,
     "lowest": 1352.0,
     "difference": 1396648.0,
@@ -75,16 +108,5 @@
     "rejection_reasons": [],
     "id": 101822498,
     "file": "documents/101822498_Odluka o dodeli.docx"
-  },
-  {
-    "winner": null,
-    "accepted": 12202.0,
-    "lowest": 4111.0,
-    "difference": 8091.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 100388569,
-    "file": "documents/100388569_Odluka o dodeli.docx"
   }
 ]
