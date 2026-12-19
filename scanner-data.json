@@ -1,34 +1,6 @@
 {
   "entries": [
     {
-      "id": "a-u-penziji-zoran-r-tomic-objasnio-ko-je-nadlezan-da-6yw3r02",
-      "title": "\"Upravni sud nije nadležan za pomilovanja\": Profesor Pravnog fakulteta u penziji Zoran R. Tomić objasnio ko je nadležan da odlučuje o aktima bivšeg predsednika Vučića",
-      "url": "https://www.blic.rs/vesti/hronika/profesor-pravnog-fakulteta-u-penziji-zoran-r-tomic-objasnio-ko-je-nadlezan-da/6yw3r02",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T15:07:57+00:00",
-      "time": "15:07",
-      "source": "Blic",
-      "category": "Пензионери",
-      "summary": "",
-      "breaking": true,
-      "alert": true,
-      "priority": 166
-    },
-    {
-      "id": "-se-hitno-oglasio-prevaranti-zloupotrebljavaju-moje-ime-vest",
-      "title": "Prevaranti zloupotrebljavaju ime poznatog pevača nakon tragedije u Bariču: Hitno se oglasio FOTO",
-      "url": "https://www.b92.net/zivot/aktuelno/295065/milance-radosavljevic-se-hitno-oglasio-prevaranti-zloupotrebljavaju-moje-ime/vest",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T18:49:00+00:00",
-      "time": "18:49",
-      "source": "B92",
-      "category": "Злоупотребе",
-      "summary": "",
-      "breaking": true,
-      "alert": false,
-      "priority": 128
-    },
-    {
       "id": "obodnaevropa-org-a-expo-izlozba-beograd-srbija-33922959-html",
       "title": "Javno slušanje o EXPO-u: O troškovima, bezbednosti, zakonitosti projekta",
       "url": "https://www.slobodnaevropa.org/a/expo-izlozba-beograd-srbija/33922959.html",
@@ -55,6 +27,20 @@
       "breaking": false,
       "alert": true,
       "priority": 101
+    },
+    {
+      "id": "dnosne-sluzbe-pojacale-mere-zastite-na-meti-americki-xxzyhtf",
+      "title": "Vanredne mere u Vašingtonu, Tajna služba hitno izmenila bezbednosni protokol! Raste strah od \"prljave bombe\": Na meti američki zvaničnici",
+      "url": "https://www.blic.rs/vesti/svet/vanredne-mere-u-vasingtonu-bezbednosne-sluzbe-pojacale-mere-zastite-na-meti-americki/xxzyhtf",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T20:33:03+00:00",
+      "time": "20:33",
+      "source": "Blic",
+      "category": "Људска права",
+      "summary": "",
+      "breaking": true,
+      "alert": false,
+      "priority": 100
     },
     {
       "id": "https-radar-nova-rs-drustvo-uhapseno-15-clanova-okg-",
@@ -85,27 +71,13 @@
       "priority": 96
     },
     {
-      "id": "-812800-nunjez-uhapsene-662-osobe-na-protestima-u-francuskoj",
-      "title": "Нуњез: Ухапшене 662 особе на протестима у Француској",
-      "url": "https://www.politika.rs/scc/clanak/812800/nunjez-uhapsene-662-osobe-na-protestima-u-francuskoj",
+      "id": "im-potezima-sad-ima-drugog-oca-posle-melinine-svadbe-w9elxz3",
+      "title": "\"ĐINI VIŠE NISAM POTREBAN\" Haris razočaran ćerkinim potezima: \"Sad ima drugog oca posle Melinine svadbe, ne komuniciramo\", ovo je tužna istina o porodičnim odnosima",
+      "url": "https://www.blic.rs/zabava/haris-razocaran-cerkinim-potezima-sad-ima-drugog-oca-posle-melinine-svadbe/w9elxz3",
       "date": "2026-12-19",
-      "datetime": "2026-12-19T19:58:00+00:00",
-      "time": "19:58",
-      "source": "Politika",
-      "category": "Хапшења",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 92
-    },
-    {
-      "id": "2-net-info-svet-295072-masovni-protesti-sirom-francuske-vest",
-      "title": "Masovni protesti širom Francuske: 73.000 ljudi na ulicama; Stotine uhapšenih FOTO",
-      "url": "https://www.b92.net/info/svet/295072/masovni-protesti-sirom-francuske/vest",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T19:20:00+00:00",
-      "time": "19:20",
-      "source": "B92",
+      "datetime": "2026-12-19T20:45:00+00:00",
+      "time": "20:45",
+      "source": "Blic",
       "category": "Хапшења",
       "summary": "",
       "breaking": false,
@@ -181,6 +153,20 @@
       "breaking": false,
       "alert": true,
       "priority": 92
+    },
+    {
+      "id": "o-skaj-poruke-slavise-kokeze-o-pretnjama-nemanji-vidicu-vest",
+      "title": "Od francuske policije zatražene Kokezine &quot;skaj&quot; poruke o planiranju napada na Vidića",
+      "url": "https://www.b92.net/info/hronika/295089/jtok-od-francuske-policije-zatrazio-skaj-poruke-slavise-kokeze-o-pretnjama-nemanji-vidicu/vest",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T21:46:00+00:00",
+      "time": "21:46",
+      "source": "B92",
+      "category": "Криминал",
+      "summary": "",
+      "breaking": false,
+      "alert": true,
+      "priority": 90
     },
     {
       "id": "poruke-slavise-kokeze-o-planiranju-napada-na-nemanju-vidica-",
@@ -323,6 +309,20 @@
       "priority": 74
     },
     {
+      "id": "no-12-miliona-poruka-kripto-mafije-vodili-i-poslovne-knjige-",
+      "title": "Ruskinja i Rus iz stana u Beogradu vodili platformu kojom je oprano najmanje 272 miliona evra širom sveta: Otkriveno 12 miliona poruka kripto-mafije, vodili i poslovne knjige",
+      "url": "https://nova.rs/vesti/hronika/ruskinja-i-rus-iz-stana-u-beogradu-vodili-platformu-kojom-je-oprano-najmanje-272-miliona-evra-sirom-sveta-otkriveno-12-miliona-poruka-kripto-mafije-vodili-i-poslovne-knjige/",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T20:28:18+00:00",
+      "time": "20:28",
+      "source": "Nova",
+      "category": "Полиција",
+      "summary": "",
+      "breaking": false,
+      "alert": true,
+      "priority": 72
+    },
+    {
       "id": "tps-www-krik-rs-vladimir-mandic-uhapsen-u-istocnom-sarajevu-",
       "title": "Vladimir Mandić uhapšen u Istočnom Sarajevu",
       "url": "https://www.krik.rs/vladimir-mandic-uhapsen-u-istocnom-sarajevu/",
@@ -351,6 +351,20 @@
       "priority": 72
     },
     {
+      "id": "koj-policija-upotrebila-suzavac-uhapseno-vise-od-360-es2g1fb",
+      "title": "Haos na demonstracijama u Francuskoj: Policija upotrebila suzavac, uhapšeno više od 360 osoba",
+      "url": "https://www.blic.rs/vesti/svet/haos-na-demonstracijama-u-francuskoj-policija-upotrebila-suzavac-uhapseno-vise-od-360/es2g1fb",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T22:08:31+00:00",
+      "time": "22:08",
+      "source": "Blic",
+      "category": "Полиција",
+      "summary": "",
+      "breaking": false,
+      "alert": true,
+      "priority": 70
+    },
+    {
       "id": "-iz-severne-makedonije-i-nelegalno-ga-prodavao-u-srbiji-html",
       "title": "Ухапшен држављанин Црне Горе – довозио дизел из Северне Македоније и нелегално га продавао у Србији",
       "url": "https://www.rts.rs/vesti/hronika/6110296/uhapsen-drzavljanin-crne-gore--dovozio-dizel-iz-severne-makedonije-i-nelegalno-ga-prodavao-u-srbiji.html",
@@ -377,34 +391,6 @@
       "breaking": false,
       "alert": true,
       "priority": 70
-    },
-    {
-      "id": "i-drustvo-tuzilac-da-ispita-bivse-zaposlene-u-rtv-vojvodina-",
-      "title": "Tužilac da ispita bivše zaposlene u RT Vojvodina",
-      "url": "https://nova.rs/vesti/drustvo/tuzilac-da-ispita-bivse-zaposlene-u-rtv-vojvodina/",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T13:57:21+00:00",
-      "time": "13:57",
-      "source": "Nova",
-      "category": "Тужилаштво",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 66
-    },
-    {
-      "id": "izborno-oglasavanje-sns-a-i-neplacene-racune-javnom-servisu-",
-      "title": "Sindikat „Nezavisnost“ RTV traži od tužilaštva da ispita predizborno oglašavanje SNS-a i neplaćene račune javnom servisu",
-      "url": "https://www.danas.rs/vesti/drustvo/sindikat-nezavisnost-rtv-trazi-od-tuzilastva-da-ispita-predizborno-oglasavanje-sns-a-i-neplacene-racune-javnom-servisu/",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T13:55:07+00:00",
-      "time": "13:55",
-      "source": "Danas",
-      "category": "Тужилаштво",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 66
     },
     {
       "id": "ta-postupanje-bivseg-rukovodstva-u-vezi-sa-oglasavanjem-sns-",
@@ -449,41 +435,13 @@
       "priority": 66
     },
     {
-      "id": "009-tuzilastvo-odbacilo-prijavu-zbog-izvestavanja-na-n1-vest",
-      "title": "Odbačena krivična prijava zbog izazivanja panike i nereda tokom izveštavanja na N1",
-      "url": "https://www.euronews.rs/srbija/aktuelno/257009/tuzilastvo-odbacilo-prijavu-zbog-izvestavanja-na-n1/vest",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T22:20:00+00:00",
-      "time": "22:20",
-      "source": "Euronews Serbia",
-      "category": "Тужилаштво",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 66
-    },
-    {
       "id": "americki-obavestajci-optuzuju-za-eksploziju-u-baricu-2p3sydg",
-      "title": "Šta je ruska služba GRU koju američki obaveštajci optužuju za eksploziju u Bariču? Afera \"ruski špijun\" tresla Srbiju i 2019: Zbog ovog snimka zakazivana sednicu Saveta za nacionalnu bezbednost  (video)",
+      "title": "Šta je ruska služba GRU koju američki obaveštajci optužuju za eksploziju u Bariču? Afera \"ruski špijun\" tresla Srbiju i 2019: Zbog ovog snimka zakazivana sednica Saveta za nacionalnu bezbednost  (video)",
       "url": "https://www.blic.rs/vesti/politika/sta-je-ruska-sluzba-gru-koju-americki-obavestajci-optuzuju-za-eksploziju-u-baricu/2p3sydg",
       "date": "2026-12-19",
       "datetime": "2026-12-19T19:50:03+00:00",
       "time": "19:50",
       "source": "Blic",
-      "category": "Људска права",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 60
-    },
-    {
-      "id": "politika-rs-scc-clanak-812724-pogledi-smitovanje-i-bez-smita",
-      "title": "Шмитовање и без Шмита",
-      "url": "https://www.politika.rs/scc/clanak/812724/pogledi/smitovanje-i-bez-smita",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T19:00:00+00:00",
-      "time": "19:00",
-      "source": "Politika",
       "category": "Људска права",
       "summary": "",
       "breaking": false,
@@ -517,6 +475,20 @@
       "breaking": false,
       "alert": false,
       "priority": 32
+    },
+    {
+      "id": "ar-nova-rs-drustvo-zloupotreba-fcs-razraden-lanac-korupcije-",
+      "title": "Dobro razrađen lanac korupcije",
+      "url": "https://radar.nova.rs/drustvo/zloupotreba-fcs-razraden-lanac-korupcije/",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T23:03:00+00:00",
+      "time": "23:03",
+      "source": "Radar",
+      "category": "Корупција",
+      "summary": "",
+      "breaking": false,
+      "alert": false,
+      "priority": 30
     },
     {
       "id": "www-danas-rs-svet-beograd-pariz-berlin-sta-hoce-ta-omladina-",
@@ -589,20 +561,6 @@
       "priority": 28
     },
     {
-      "id": "atovic-se-oglasio-povodom-hapsenja-ministra-slavena-radunovi",
-      "title": "MILATOVIĆ PROGOVORIO NAKON HAPŠENJA MINISTRA \"Svi se plaše da ruka pravde ne zakuca i na njihova vrata\"",
-      "url": "https://www.kurir.rs/region/crna-gora/10196954/milatovic-se-oglasio-povodom-hapsenja-ministra-slavena-radunovi",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T15:43:41+00:00",
-      "time": "15:43",
-      "source": "Kurir",
-      "category": "Хапшења",
-      "summary": "",
-      "breaking": false,
-      "alert": false,
-      "priority": 26
-    },
-    {
       "id": "ttps-radar-nova-rs-drustvo-u-susret-praznicima-i-hapsenjima-",
       "title": "U susret praznicima i hapšenjima",
       "url": "https://radar.nova.rs/drustvo/u-susret-praznicima-i-hapsenjima/",
@@ -629,20 +587,6 @@
       "breaking": false,
       "alert": false,
       "priority": 25
-    },
-    {
-      "id": "luidotehnic-demantuju-kreni-promeni-o-nabavci-za-eps-pfw9hy8",
-      "title": "Tri kompanije odgovorile na optužbe zbog nabavke EPS-a: \"Podržavamo svaku institucionalnu proveru\"",
-      "url": "https://www.blic.rs/biznis/vesti/ljubex-rolling-world-i-fluidotehnic-demantuju-kreni-promeni-o-nabavci-za-eps/pfw9hy8",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T19:41:29+00:00",
-      "time": "19:41",
-      "source": "Blic",
-      "category": "Јавне набавке",
-      "summary": "",
-      "breaking": false,
-      "alert": false,
-      "priority": 24
     },
     {
       "id": "ciji-u-nabavci-lezajeva-za-potrebe-proizvodnje-uglja-za-eps-",
@@ -687,18 +631,74 @@
       "priority": 8
     },
     {
-      "id": "stete-a-onda-umro-nekoliko-sati-kasnije-tragedija-sa-eqpmvmx",
-      "title": "Dobio više od milion dolara odštete, a onda umro nekoliko sati kasnije: Tragedija sa snimanja \"Nemoguće misije 2\"",
-      "url": "https://www.blic.rs/kultura/dobio-vise-od-milion-dolara-odstete-a-onda-umro-nekoliko-sati-kasnije-tragedija-sa/eqpmvmx",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T15:00:00+00:00",
-      "time": "15:00",
-      "source": "Blic",
+      "id": "ava-daje-dest-milijardi-za-ems-i-eds-srbijagas-ceka-dve-vest",
+      "title": "Država daje šest milijardi za EMS i EDS: Srbijagas čeka još dve milijarde",
+      "url": "https://www.euronews.rs/srbija/politika/257160/drzava-daje-dest-milijardi-za-ems-i-eds-srbijagas-ceka-dve/vest",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T17:11:00+00:00",
+      "time": "17:11",
+      "source": "Euronews Serbia",
       "category": "Извршења",
       "summary": "",
       "breaking": false,
       "alert": false,
       "priority": 8
+    },
+    {
+      "id": "nom-karleusom-sklopio-osam-ugovora-vrednih-236-miliona-evra-",
+      "title": "Telekom sa Jelenom Karleušom sklopio osam ugovora vrednih 2,36 miliona evra",
+      "url": "https://www.krik.rs/telekom-sa-jelenom-karleusom-sklopio-osam-ugovora-vrednih-236-miliona-evra/",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T07:34:04+00:00",
+      "time": "07:34",
+      "source": "KRIK",
+      "category": "Људска права",
+      "summary": "",
+      "breaking": false,
+      "alert": false,
+      "priority": 8
+    },
+    {
+      "id": "tima-setnje-kroz-gradske-centre-privedeno-vise-od-600-ljudi-",
+      "title": "Francuska policija zabranila demonstrantima šetnje kroz gradske centre, privedeno više od 600 ljudi",
+      "url": "https://nova.rs/vesti/svet/francuska-policija-zabranila-demonstrantima-setnje-kroz-gradske-centre-privedeno-vise-od-600-ljudi/",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T21:52:44+00:00",
+      "time": "21:52",
+      "source": "Nova",
+      "category": "Полиција",
+      "summary": "",
+      "breaking": false,
+      "alert": false,
+      "priority": 4
+    },
+    {
+      "id": "olicija-zabranila-demonstrantima-setnje-kroz-gradske-centre-",
+      "title": "Francuska policija zabranila demonstrantima šetnje kroz gradske centre, privedeno više od 600 ljudi",
+      "url": "https://n1info.rs/svet/francuska-policija-zabranila-demonstrantima-setnje-kroz-gradske-centre/",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T21:45:42+00:00",
+      "time": "21:45",
+      "source": "N1",
+      "category": "Полиција",
+      "summary": "",
+      "breaking": false,
+      "alert": false,
+      "priority": 4
+    },
+    {
+      "id": "olicija-zabranila-demonstrantima-setnje-kroz-gradske-centre-",
+      "title": "Francuska policija zabranila demonstrantima šetnje kroz gradske centre, privedeno više od 600 ljudi",
+      "url": "https://www.danas.rs/svet/francuska-policija-zabranila-demonstrantima-setnje-kroz-gradske-centre/",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T21:41:02+00:00",
+      "time": "21:41",
+      "source": "Danas",
+      "category": "Полиција",
+      "summary": "",
+      "breaking": false,
+      "alert": false,
+      "priority": 4
     }
   ],
   "all_sources": [
