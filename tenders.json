@@ -1,6 +1,17 @@
 [
   {
     "winner": null,
+    "accepted": 1000000.0,
+    "lowest": 4202.0,
+    "difference": 995798.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 100400035,
+    "file": "documents/100400035_1533731-1-3100-0810-2026.pdf"
+  },
+  {
+    "winner": null,
     "accepted": 5732802.0,
     "lowest": 12202.0,
     "difference": 5720600.0,
@@ -97,16 +108,5 @@
     "rejection_reasons": [],
     "id": 103064746,
     "file": "documents/103064746_Odluka o dodeli.docx"
-  },
-  {
-    "winner": null,
-    "accepted": 12202.0,
-    "lowest": 2110.0,
-    "difference": 10092.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 104424829,
-    "file": "documents/104424829_Odluka o dodeli.docx"
   }
 ]
