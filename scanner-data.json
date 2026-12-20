@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "id": "197572-prevara-u-porecu-lazni-poklon-za-penzionere-kao-mamac",
-      "title": "BAKI (87) PONUDILI POKLON, A ONDA JE USLEDIO UŽAS! Policija traga za dvojicom muškaraca, građanima upućeno upozorenje",
-      "url": "https://www.kurir.rs/region/hrvatska/10197572/prevara-u-porecu-lazni-poklon-za-penzionere-kao-mamac",
-      "date": "2026-12-20",
-      "datetime": "2026-12-20T14:15:02+00:00",
-      "time": "14:15",
-      "source": "Kurir",
-      "category": "Полиција",
-      "summary": "",
-      "breaking": true,
-      "alert": false,
-      "priority": 104
-    },
-    {
       "id": "7-nenad-stefanovic-vjt-baric-istraga-branko-stamenkovic-html",
       "title": "Стефановић: На месту несреће сазнао сам да ЈТОК преузима истрагу у Баричу",
       "url": "https://www.rts.rs/vesti/drustvo/6110737/nenad-stefanovic-vjt-baric-istraga-branko-stamenkovic.html",
@@ -27,6 +13,62 @@
       "breaking": false,
       "alert": true,
       "priority": 101
+    },
+    {
+      "id": "uca-traze-hitno-izmestanje-fabrike-raketa-iz-naselja-lgejb5x",
+      "title": "Meštani Leštana i okolnih podavalskih naselja traže hitno izmeštanje fabrike raketa iz naselja",
+      "url": "https://www.blic.rs/vesti/beograd/mestani-lestana-i-zuca-traze-hitno-izmestanje-fabrike-raketa-iz-naselja/lgejb5x",
+      "date": "2026-12-20",
+      "datetime": "2026-12-20T21:38:37+00:00",
+      "time": "21:38",
+      "source": "Blic",
+      "category": "Људска права",
+      "summary": "",
+      "breaking": true,
+      "alert": false,
+      "priority": 100
+    },
+    {
+      "id": "kapiji-islamskog-verskog-objekta-u-bajmoku-kod-subotice-html",
+      "title": "Увредљиви графити исписани на капији исламског верског објекта у Бајмоку код Суботице",
+      "url": "https://www.rts.rs/vesti/hronika/6110842/uvredljivi-grafiti-ispisani-na-kapiji-islamskog-verskog-objekta-u-bajmoku-kod-subotice.html",
+      "date": "2026-12-20",
+      "datetime": "2026-12-20T21:32:43+00:00",
+      "time": "21:32",
+      "source": "RTS",
+      "category": "Људска права",
+      "summary": "",
+      "breaking": true,
+      "alert": false,
+      "priority": 100
+    },
+    {
+      "id": "slodjinu-zabelezena-povecana-koncentracija-formaldehida-vest",
+      "title": "Hitno upozorenje &quot;Batuta&quot;; Građanima upućen apel: &quot;Ostanite u zatvorenom, ne otvarajte prozore&quot;",
+      "url": "https://www.b92.net/info/drustvo/295291/batut-u-mislodjinu-zabelezena-povecana-koncentracija-formaldehida/vest",
+      "date": "2026-12-20",
+      "datetime": "2026-12-20T21:09:00+00:00",
+      "time": "21:09",
+      "source": "B92",
+      "category": "Лишени слободе",
+      "summary": "",
+      "breaking": true,
+      "alert": false,
+      "priority": 100
+    },
+    {
+      "id": "ktor-prve-iskre-reagovao-kada-je-doslo-do-eksplozije-7y7n20y",
+      "title": "\"Ako vatra pređe u blok B, otići će pola Obrenovca!\" Čaušić opisao kako je direktor \"Prve iskre\" reagovao kada je došlo do eksplozije: \"Uznemiren, dezorijentisan...\"",
+      "url": "https://www.blic.rs/vesti/hronika/causic-opisao-kako-je-direktor-prve-iskre-reagovao-kada-je-doslo-do-eksplozije/7y7n20y",
+      "date": "2026-12-20",
+      "datetime": "2026-12-20T21:07:58+00:00",
+      "time": "21:07",
+      "source": "Blic",
+      "category": "Људска права",
+      "summary": "",
+      "breaking": true,
+      "alert": false,
+      "priority": 100
     },
     {
       "id": "-257425-protest-zbog-fabrike-raketa-ede-pro-u-lestanima-vest",
@@ -99,18 +141,18 @@
       "priority": 98
     },
     {
-      "id": "-uhapsena-u-francuskoj-planirali-teroristicke-napade-3x3gmey",
-      "title": "Dva tinejdžera uhapšena u Francuskoj: Planirali terorističke napade",
-      "url": "https://www.blic.rs/vesti/svet/dva-tinejdzera-uhapsena-u-francuskoj-planirali-teroristicke-napade/3x3gmey",
+      "id": "-mandic-stao-u-odbranu-uhapsenog-ministra-radunovica-dj3lsq7",
+      "title": "\"On je nevin, verujem da je radio zakonito!\" Mandić stao u odbranu uhapšenog ministra Radunovića: \"Niko ne može biti optužen bez dokaza\"",
+      "url": "https://www.blic.rs/vesti/politika/andrija-mandic-stao-u-odbranu-uhapsenog-ministra-radunovica/dj3lsq7",
       "date": "2026-12-20",
-      "datetime": "2026-12-20T14:40:29+00:00",
-      "time": "14:40",
+      "datetime": "2026-12-20T20:50:13+00:00",
+      "time": "20:50",
       "source": "Blic",
-      "category": "Криминал",
+      "category": "Хапшења",
       "summary": "",
       "breaking": false,
       "alert": true,
-      "priority": 96
+      "priority": 92
     },
     {
       "id": "p-kultura-10197779-uhapsen-kasper-smart-decko-dzenifer-lopez",
@@ -134,34 +176,6 @@
       "datetime": "2026-12-20T17:53:47+00:00",
       "time": "17:53",
       "source": "Blic",
-      "category": "Хапшења",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 92
-    },
-    {
-      "id": "m-kao-postenog-i-odanog-coveka-verujem-da-je-radio-zakonito-",
-      "title": "Mandić se oglasio o uhapšenom ministru: On mi je prijatelj",
-      "url": "https://nova.rs/vesti/svet/mandic-radunovica-znam-kao-postenog-i-odanog-coveka-verujem-da-je-radio-zakonito/",
-      "date": "2026-12-20",
-      "datetime": "2026-12-20T15:58:06+00:00",
-      "time": "15:58",
-      "source": "Nova",
-      "category": "Хапшења",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 92
-    },
-    {
-      "id": "ojica-tinejdzera-potencijalne-mete-bili-politicari-i-mediji-",
-      "title": "Sprečeni teroristički napadi u Francuskoj: Uhapšena dvojica tinejdžera, potencijalne mete bili političari i mediji",
-      "url": "https://nova.rs/vesti/svet/spreceni-teroristicki-napadi-u-francuskoj-uhapsena-dvojica-tinejdzera-potencijalne-mete-bili-politicari-i-mediji/",
-      "date": "2026-12-20",
-      "datetime": "2026-12-20T14:47:59+00:00",
-      "time": "14:47",
-      "source": "Nova",
       "category": "Хапшења",
       "summary": "",
       "breaking": false,
@@ -267,20 +281,6 @@
       "priority": 72
     },
     {
-      "id": "adica-da-ga-je-kolega-pretukao-u-stanici-udarao-ga-i-nc9410m",
-      "title": "Policija ispituje tvrdnje mladića da ga je kolega pretukao u stanici u Crnoj Gori: Udarao ga i nakon što je pao na krevet?!",
-      "url": "https://www.blic.rs/vesti/hronika/policija-ispituje-tvrdnje-mladica-da-ga-je-kolega-pretukao-u-stanici-udarao-ga-i/nc9410m",
-      "date": "2026-12-20",
-      "datetime": "2026-12-20T15:48:44+00:00",
-      "time": "15:48",
-      "source": "Blic",
-      "category": "Полиција",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 70
-    },
-    {
       "id": "57375-beograd-uhapsen-zbog-sumnje-na-ubistvo-u-pokusaju-vest",
       "title": "Uhapšen muškarac zbog pokušaja ubistva na Savskom vencu: Nožem napao dvojicu u parku",
       "url": "https://www.euronews.rs/srbija/aktuelno/257375/beograd-uhapsen-zbog-sumnje-na-ubistvo-u-pokusaju/vest",
@@ -293,6 +293,20 @@
       "breaking": false,
       "alert": true,
       "priority": 70
+    },
+    {
+      "id": "zija-u-baricu-povezana-sa-pokusajem-sabotaze-u-rumuniji-vest",
+      "title": "Evropa gori: Nižu se eksplozije u fabrikama oružja; Istražuje se i Barič",
+      "url": "https://www.b92.net/info/hronika/295299/eksplozija-u-baricu-povezana-sa-pokusajem-sabotaze-u-rumuniji/vest",
+      "date": "2026-12-20",
+      "datetime": "2026-12-20T21:55:00+00:00",
+      "time": "21:55",
+      "source": "B92",
+      "category": "Тужилаштво",
+      "summary": "",
+      "breaking": false,
+      "alert": true,
+      "priority": 66
     },
     {
       "id": "-stamenkovic-tuzilastvo-istraga-eksplozija-prva-iskra-baric-",
@@ -323,20 +337,6 @@
       "priority": 66
     },
     {
-      "id": "nom-automobilu-odbornice-sns-nigde-osude-ni-reakcije-flkjmyp",
-      "title": "\"Jovo Bakiću, da li je ovo ono što ste tražili?\" Jovanov o paljenju automobila lokalne odbornice SNS: \"Čupić bar da pozove policiju i tužilaštvo da rade svoj posao\"",
-      "url": "https://www.blic.rs/vesti/politika/jovanov-o-zapaljenom-automobilu-odbornice-sns-nigde-osude-ni-reakcije/flkjmyp",
-      "date": "2026-12-20",
-      "datetime": "2026-12-20T16:40:24+00:00",
-      "time": "16:40",
-      "source": "Blic",
-      "category": "Тужилаштво",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 66
-    },
-    {
       "id": "dnaevropa-org-a-srbija-radic-pritvor-poternica-33923690-html",
       "title": "Ukinuto rešenje o pritvoru vojnom analitičaru Aleksandru Radiću i povučena poternica",
       "url": "https://www.slobodnaevropa.org/a/srbija-radic-pritvor-poternica/33923690.html",
@@ -349,6 +349,20 @@
       "breaking": false,
       "alert": true,
       "priority": 66
+    },
+    {
+      "id": "rika-izrucila-sad-osumnjicenog-za-pranje-novca-narko-kartela",
+      "title": "Костарика изручила САД осумњиченог за прање новца нарко-картела",
+      "url": "https://www.politika.rs/scc/clanak/813235/kostarika-izrucila-sad-osumnjicenog-za-pranje-novca-narko-kartela",
+      "date": "2026-12-20",
+      "datetime": "2026-12-20T23:10:00+00:00",
+      "time": "23:10",
+      "source": "Politika",
+      "category": "Људска права",
+      "summary": "",
+      "breaking": false,
+      "alert": true,
+      "priority": 60
     },
     {
       "id": "zma-i-politicke-agresivnosti-humor-je-ono-sto-nam-preostaje-",
@@ -391,6 +405,20 @@
       "breaking": false,
       "alert": false,
       "priority": 32
+    },
+    {
+      "id": "r-nova-rs-global-sad-tramp-administracija-ziloti-prevaranti-",
+      "title": "Između Trampove korupcije i Milerovog fanatizma",
+      "url": "https://radar.nova.rs/global/sad-tramp-administracija-ziloti-prevaranti/",
+      "date": "2026-12-20",
+      "datetime": "2026-12-20T23:03:00+00:00",
+      "time": "23:03",
+      "source": "Radar",
+      "category": "Корупција",
+      "summary": "",
+      "breaking": false,
+      "alert": false,
+      "priority": 30
     },
     {
       "id": "-region-crnogorski-ministar-slaven-radunovic-podneo-ostavku-",
@@ -449,6 +477,20 @@
       "priority": 30
     },
     {
+      "id": "a-10197212-potvrdjena-optuznica-protiv-inspektora-halilovica",
+      "title": "POTVRĐENA OPTUŽNICA PROTIV INSPEKTORA HALILOVIĆA: Odavao službene tajne, terete ga za zloupotrebu položaja",
+      "url": "https://www.kurir.rs/region/bosna-i-hercegovina/10197212/potvrdjena-optuznica-protiv-inspektora-halilovica",
+      "date": "2026-12-20",
+      "datetime": "2026-12-20T23:01:00+00:00",
+      "time": "23:01",
+      "source": "Kurir",
+      "category": "Злоупотребе",
+      "summary": "",
+      "breaking": false,
+      "alert": false,
+      "priority": 28
+    },
+    {
       "id": "va-rs-drustvo-posledica-mahinacija-i-politickih-zloupotreba-",
       "title": "Posledica mahinacija i političkih zloupotreba",
       "url": "https://radar.nova.rs/drustvo/posledica-mahinacija-i-politickih-zloupotreba/",
@@ -465,25 +507,11 @@
     {
       "id": "c-o-hapsenju-slavena-radunovica-verujem-da-je-radio-zakonito",
       "title": "MANDIĆ SE OGLASIO POVODOM HAPŠENJA MINISTRA! Stao u odbranu dugogodišnjeg prijatelja i poslao snažnu poruku tužilaštvu i sudovima",
-      "url": "https://www.kurir.rs/planeta/10197834/andrija-mandic-o-hapsenju-slavena-radunovica-verujem-da-je-radio-zakonito",
+      "url": "https://www.kurir.rs/region/crna-gora/10197834/andrija-mandic-o-hapsenju-slavena-radunovica-verujem-da-je-radio-zakonito",
       "date": "2026-12-20",
       "datetime": "2026-12-20T20:36:46+00:00",
       "time": "20:36",
       "source": "Kurir",
-      "category": "Хапшења",
-      "summary": "",
-      "breaking": false,
-      "alert": false,
-      "priority": 26
-    },
-    {
-      "id": "ttps-radar-nova-rs-drustvo-u-susret-praznicima-i-hapsenjima-",
-      "title": "U susret praznicima i hapšenjima",
-      "url": "https://radar.nova.rs/drustvo/u-susret-praznicima-i-hapsenjima/",
-      "date": "2026-12-13",
-      "datetime": "2026-12-13T23:03:00+00:00",
-      "time": "23:03",
-      "source": "Radar",
       "category": "Хапшења",
       "summary": "",
       "breaking": false,
@@ -498,20 +526,6 @@
       "datetime": "2026-12-20T18:05:04+00:00",
       "time": "18:05",
       "source": "Danas",
-      "category": "Криминал",
-      "summary": "",
-      "breaking": false,
-      "alert": false,
-      "priority": 24
-    },
-    {
-      "id": "0-najbolje-tv-serije-2026-koje-su-osvojile-kriticare-eh8ht7c",
-      "title": "Ovo je 10 najboljih serija 2026. godine prema Rotten Tomatoes: Prvih 7 ima impresivnih 100 % pozitivnih kritika",
-      "url": "https://www.blic.rs/kultura/rotten-tomatoes-top-10-najbolje-tv-serije-2026-koje-su-osvojile-kriticare/eh8ht7c",
-      "date": "2026-12-20",
-      "datetime": "2026-12-20T15:15:00+00:00",
-      "time": "15:15",
-      "source": "Blic",
       "category": "Криминал",
       "summary": "",
       "breaking": false,
@@ -575,20 +589,6 @@
       "priority": 8
     },
     {
-      "id": "a-15-miliona-dolara-zbog-krsenja-pravila-o-ogranicenju-plata",
-      "title": "BRUTALNA KAZNA U NBA LIGI: Milvoki Baksi moraju da plate 15 MILIONA DOLARA - evo i zbog čega!",
-      "url": "https://www.kurir.rs/sport/kosarka/10197603/nba-liga-kaznila-milvoki-sa-15-miliona-dolara-zbog-krsenja-pravila-o-ogranicenju-plata",
-      "date": "2026-12-20",
-      "datetime": "2026-12-20T14:39:13+00:00",
-      "time": "14:39",
-      "source": "Kurir",
-      "category": "Људска права",
-      "summary": "",
-      "breaking": false,
-      "alert": false,
-      "priority": 8
-    },
-    {
       "id": "nom-karleusom-sklopio-osam-ugovora-vrednih-236-miliona-evra-",
       "title": "Telekom sa Jelenom Karleušom sklopio osam ugovora vrednih 2,36 miliona evra",
       "url": "https://www.krik.rs/telekom-sa-jelenom-karleusom-sklopio-osam-ugovora-vrednih-236-miliona-evra/",
@@ -601,6 +601,34 @@
       "breaking": false,
       "alert": false,
       "priority": 8
+    },
+    {
+      "id": "-region-crna-gora-10197743-rekordna-zaplena-petardi-u-tuzima",
+      "title": "REKORDNA ZAPLENA U TUZIMA: Policija pronašla skoro 25.000 petardi i još 2.300 pirotehničkih sredstava",
+      "url": "https://www.kurir.rs/region/crna-gora/10197743/rekordna-zaplena-petardi-u-tuzima",
+      "date": "2026-12-20",
+      "datetime": "2026-12-20T23:21:00+00:00",
+      "time": "23:21",
+      "source": "Kurir",
+      "category": "Полиција",
+      "summary": "",
+      "breaking": false,
+      "alert": false,
+      "priority": 4
+    },
+    {
+      "id": "-813227-izraelski-desnicari-napali-autobus-i-arapskog-vozaca",
+      "title": "Израелски десничари напали аутобус и арапског возача",
+      "url": "https://www.politika.rs/scc/clanak/813227/izraelski-desnicari-napali-autobus-i-arapskog-vozaca",
+      "date": "2026-12-20",
+      "datetime": "2026-12-20T22:17:00+00:00",
+      "time": "22:17",
+      "source": "Politika",
+      "category": "Полиција",
+      "summary": "",
+      "breaking": false,
+      "alert": false,
+      "priority": 4
     },
     {
       "id": "ro-25000-petardi-i-oko-2300-ostalih-pirotehnickih-sredstava-",
@@ -631,54 +659,12 @@
       "priority": 4
     },
     {
-      "id": "a-osoba-poginula-u-saobracajnoj-nesreci-na-glasinackom-polju",
-      "title": "Једна особа погинула у саобраћајној несрећи на Гласиначком пољу",
-      "url": "https://www.politika.rs/scc/clanak/813174/jedna-osoba-poginula-u-saobracajnoj-nesreci-na-glasinackom-polju",
-      "date": "2026-12-20",
-      "datetime": "2026-12-20T19:16:00+00:00",
-      "time": "19:16",
-      "source": "Politika",
-      "category": "Полиција",
-      "summary": "",
-      "breaking": false,
-      "alert": false,
-      "priority": 4
-    },
-    {
-      "id": "licija-privela-13-navijaca-hajduka-posle-utakmice-sa-dinamom",
-      "title": "Полиција привела 13 навијача Хајдука после утакмице са Динамом",
-      "url": "https://www.politika.rs/scc/clanak/813173/sport/policija-privela-13-navijaca-hajduka-posle-utakmice-sa-dinamom",
-      "date": "2026-12-20",
-      "datetime": "2026-12-20T19:11:00+00:00",
-      "time": "19:11",
-      "source": "Politika",
-      "category": "Полиција",
-      "summary": "",
-      "breaking": false,
-      "alert": false,
-      "priority": 4
-    },
-    {
       "id": "-organizacija-17-novembar-istorija-napadi-i-hapsenje-clanova",
       "title": "USPELI SU DA UBIJU ŠEFA CIA I BRITANSKOG DIPLOMATU Evropska policija je ovu terorističku grupu lovila punih 27 godina, a evo kako su konačno uhvaćeni (VIDEO)",
       "url": "https://www.kurir.rs/planeta/10197772/teroristicka-organizacija-17-novembar-istorija-napadi-i-hapsenje-clanova",
       "date": "2026-12-20",
       "datetime": "2026-12-20T18:22:55+00:00",
       "time": "18:22",
-      "source": "Kurir",
-      "category": "Полиција",
-      "summary": "",
-      "breaking": false,
-      "alert": false,
-      "priority": 4
-    },
-    {
-      "id": "07-policija-istrazuje-premlacivanje-decaka-u-vrnjackoj-banji",
-      "title": "POLICIJA ISTRAŽUJE SLUČAJ PREMLAĆIVANJA DEČAKA (8) U VRNJAČKOJ BANJI: Utvrđuje se i da li je slučaj povezan sa otmicom deteta iz novembra meseca (video)",
-      "url": "https://www.kurir.rs/crna-hronika/10197607/policija-istrazuje-premlacivanje-decaka-u-vrnjackoj-banji",
-      "date": "2026-12-20",
-      "datetime": "2026-12-20T14:42:49+00:00",
-      "time": "14:42",
       "source": "Kurir",
       "category": "Полиција",
       "summary": "",
@@ -699,6 +685,20 @@
       "breaking": false,
       "alert": false,
       "priority": 4
+    },
+    {
+      "id": "-nule-u-svim-rubrikama-rajakovic-preziveo-senguna-video-vest",
+      "title": "Bogdanove nule u svim rubrikama – Rajaković &quot;preživeo&quot; Šenguna VIDEO",
+      "url": "https://www.b92.net/sport/kosarka/nba/295304/bogdanove-nule-u-svim-rubrikama-rajakovic-preziveo-senguna-video/vest",
+      "date": "2026-12-20",
+      "datetime": "2026-12-20T23:18:00+00:00",
+      "time": "23:18",
+      "source": "B92",
+      "category": "Људска права",
+      "summary": "",
+      "breaking": false,
+      "alert": false,
+      "priority": 0
     }
   ],
   "all_sources": [
