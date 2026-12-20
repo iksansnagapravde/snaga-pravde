@@ -1,6 +1,17 @@
 [
   {
     "winner": null,
+    "accepted": 4126000.0,
+    "lowest": 9202.0,
+    "difference": 4116798.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 100539187,
+    "file": "documents/100539187_Odluka o dodeli partija 2.pdf"
+  },
+  {
+    "winner": null,
     "accepted": 1000000.0,
     "lowest": 4202.0,
     "difference": 995798.0,
@@ -97,16 +108,5 @@
     "rejection_reasons": [],
     "id": 100898464,
     "file": "documents/100898464_Odluka o dodeli ugovora Partija II.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 12202.0,
-    "lowest": 2110.0,
-    "difference": 10092.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 103064746,
-    "file": "documents/103064746_Odluka o dodeli.docx"
   }
 ]
