@@ -1,103 +1,57 @@
 [
   {
     "winner": null,
-    "accepted": 3700000.0,
-    "lowest": 6224.0,
-    "difference": 3693776.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 100002516,
-    "file": "documents/100002516_Odluka o dodeli ugovora.docx"
-  },
-  {
-    "winner": "RSD Ugovor se dodeljuje pr",
-    "accepted": 360000.0,
-    "lowest": 11202.0,
-    "difference": 348798.0,
-    "status": "objasnjeno",
-    "suspicious": true,
-    "rejection_reasons": [
-      "ne odgovara"
-    ],
-    "id": 102848223,
-    "file": "documents/102848223_Odluka o dodeli ugovora (1).pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 13919957.54,
-    "lowest": 2537.0,
-    "difference": 13917420.54,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 100143246,
-    "file": "documents/100143246_7. Odluka o dodeli ugovora.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 6141666.67,
+    "accepted": 384000.0,
     "lowest": 12202.0,
-    "difference": 6129464.67,
+    "difference": 371798.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 101727796,
-    "file": "documents/101727796_Odluka o dodeli ugovora.pdf"
+    "id": 100134880,
+    "file": "documents/100134880_Odluka o dodeli ugovora JN 30-26.pdf"
   },
   {
     "winner": null,
-    "accepted": 1560000.0,
-    "lowest": 11202.0,
-    "difference": 1548798.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 100249211,
-    "file": "documents/100249211_Odluka o dodeli ugovora.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 64152.0,
+    "accepted": 23266600.8,
     "lowest": 12202.0,
-    "difference": 51950.0,
+    "difference": 23254398.8,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 104692411,
-    "file": "documents/104692411_Odluka o dodeli.docx"
+    "id": 106595408,
+    "file": "documents/106595408_Odluka o dodeli ugovora.docx"
   },
   {
     "winner": null,
-    "accepted": 42235000.0,
-    "lowest": 11202.0,
-    "difference": 42223798.0,
+    "accepted": 12342.0,
+    "lowest": 12202.0,
+    "difference": 140.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 107544413,
-    "file": "documents/107544413_IMG_20261221_0005.pdf"
+    "id": 101266668,
+    "file": "documents/101266668_Odluka o dodeli.docx"
   },
   {
     "winner": null,
-    "accepted": 1438800.0,
-    "lowest": 1920.0,
-    "difference": 1436880.0,
+    "accepted": 12342.0,
+    "lowest": 12202.0,
+    "difference": 140.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 108729278,
-    "file": "documents/108729278_Odluka o dodeli ugovora 69-26.pdf"
+    "id": 100895181,
+    "file": "documents/100895181_Odluka o dodeli.docx"
   },
   {
     "winner": null,
-    "accepted": 1680000.0,
-    "lowest": 6105.0,
-    "difference": 1673895.0,
+    "accepted": 12342.0,
+    "lowest": 12202.0,
+    "difference": 140.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 108596198,
-    "file": "documents/108596198_Odluka o dodeli Ugovora.pdf"
+    "id": 101892768,
+    "file": "documents/101892768_Odluka o dodeli.docx"
   }
 ]
