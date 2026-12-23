@@ -1,5 +1,27 @@
 [
   {
+    "winner": "RSD Ugovor se dodeljuje pr",
+    "accepted": 6300000.0,
+    "lowest": 3211.0,
+    "difference": 6296789.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 103738055,
+    "file": "documents/103738055_Odluka o dodeli ugovora (16).pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 3942954.0,
+    "lowest": 4263.0,
+    "difference": 3938691.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 110530504,
+    "file": "documents/110530504_ODLIKA O  DODELI UGOVORA.pdf"
+  },
+  {
     "winner": null,
     "accepted": 12202.0,
     "lowest": 10382.0,
@@ -75,16 +97,5 @@
     "rejection_reasons": [],
     "id": 106777811,
     "file": "documents/106777811_Odluka - 07.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 12202.0,
-    "lowest": 10382.0,
-    "difference": 1820.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 112295021,
-    "file": "documents/112295021_Odluka o dodeli.docx"
   }
 ]
