@@ -1,6 +1,48 @@
 {
   "entries": [
     {
+      "id": "bjekata-u-baricu-pristup-crvenoj-zoni-i-dalje-zabranjen-html",
+      "title": "Наставља се процена штете и безбедности објеката у Баричу; приступ црвеној зони и даље забрањен",
+      "url": "https://www.rts.rs/vesti/drustvo/6113400/nastavlja-se-procena-stete-i-bezbednosti-objekata-u-baricu-pristup-crvenoj-zoni-i-dalje-zabranjen.html",
+      "date": "2026-12-24",
+      "datetime": "2026-12-24T05:07:37+00:00",
+      "time": "05:07",
+      "source": "RTS",
+      "category": "Организовани криминал",
+      "summary": "",
+      "breaking": false,
+      "alert": true,
+      "priority": 101
+    },
+    {
+      "id": "https-www-danas-rs-zivot-promene-na-kozi-bolest-jetre-",
+      "title": "Gastroenterolog otkriva pet promena na koži koje mogu ukazivati na bolest jetre",
+      "url": "https://www.danas.rs/zivot/promene-na-kozi-bolest-jetre/",
+      "date": "2026-12-24",
+      "datetime": "2026-12-24T06:03:32+00:00",
+      "time": "06:03",
+      "source": "Danas",
+      "category": "Извршења",
+      "summary": "",
+      "breaking": true,
+      "alert": false,
+      "priority": 100
+    },
+    {
+      "id": "uprazni-putnici-propustaju-letove-zbog-novog-sistema-4t3dkdm",
+      "title": "KOLAPS NA AERODROMIMA U EVROPI Avioni leteli poluprazni, putnici propuštaju letove zbog novog sistema, a tek sledi HAOS: \"EU će se ugušiti u birokratiji!\"",
+      "url": "https://www.blic.rs/vesti/svet/avioni-u-evropi-polecu-poluprazni-putnici-propustaju-letove-zbog-novog-sistema/4t3dkdm",
+      "date": "2026-12-24",
+      "datetime": "2026-12-24T04:57:00+00:00",
+      "time": "04:57",
+      "source": "Blic",
+      "category": "Људска права",
+      "summary": "",
+      "breaking": true,
+      "alert": false,
+      "priority": 100
+    },
+    {
       "id": "net-info-hronika-295945-eksplozija-u-baricu-23-decembar-vest",
       "title": "Kuće u Bariču potpuno uništene; U Urgentnom centru 18 osoba; Građanima upućen važan apel VIDEO",
       "url": "https://www.b92.net/info/hronika/295945/eksplozija-u-baricu-23-decembar/vest",
@@ -26,20 +68,6 @@
       "summary": "",
       "breaking": false,
       "alert": true,
-      "priority": 100
-    },
-    {
-      "id": "tudentska-lista-rad-na-odredjeno-vreme-mario-reljanovic-html",
-      "title": "Рељановић: Комисија да продужи уговоре радницима на одређено време у јавном сектору",
-      "url": "https://www.rts.rs/vesti/drustvo/6113238/studentska-lista-rad-na-odredjeno-vreme-mario-reljanovic.html",
-      "date": "2026-12-23",
-      "datetime": "2026-12-23T19:18:30+00:00",
-      "time": "19:18",
-      "source": "RTS",
-      "category": "Социјална права",
-      "summary": "",
-      "breaking": true,
-      "alert": false,
       "priority": 100
     },
     {
@@ -127,20 +155,6 @@
       "priority": 92
     },
     {
-      "id": "https-vreme-com-razno-dani-mandatara-i-pritvorenika-",
-      "title": "Dani mandatara i pritvorenika",
-      "url": "https://vreme.com/razno/dani-mandatara-i-pritvorenika/",
-      "date": "2026-12-23",
-      "datetime": "2026-12-23T22:03:44+00:00",
-      "time": "22:03",
-      "source": "Vreme",
-      "category": "Хапшења",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 92
-    },
-    {
       "id": "e-da-su-bez-dozvole-gradili-na-mestu-hotela-jugoslavija-html",
       "title": "Ухапшена одговорна лица \"Миленијум тима\" и \"Денјуб риверсајда\", сумња се да су без дозволе градили на месту хотела \"Југославија\"",
       "url": "https://www.rts.rs/vesti/hronika/6113386/uhapsena-odgovorna-lica-milenijum-tima-i-denjub-riversajda-sumnja-se-da-su-bez-dozvole-gradili-na-mestu-hotela-jugoslavija.html",
@@ -190,20 +204,6 @@
       "datetime": "2026-12-23T20:00:00+00:00",
       "time": "20:00",
       "source": "N1",
-      "category": "Хапшења",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 92
-    },
-    {
-      "id": "se-znalo-ranije-to-je-pokazatelj-da-nismo-imali-institucije-",
-      "title": "Bokić: Sve zbog čega su uhapšeni Šapić i Vučević se znalo ranije, to je pokazatelj da nismo imali institucije",
-      "url": "https://nova.rs/vesti/hronika/bokic-sve-zbog-cega-su-uhapseni-sapic-i-vucevic-se-znalo-ranije-to-je-pokazatelj-da-nismo-imali-institucije/",
-      "date": "2026-12-23",
-      "datetime": "2026-12-23T18:39:58+00:00",
-      "time": "18:39",
-      "source": "Nova",
       "category": "Хапшења",
       "summary": "",
       "breaking": false,
@@ -309,6 +309,20 @@
       "priority": 92
     },
     {
+      "id": "-za-manipulisanje-gradjanima-i-finansijske-malverzacije-html",
+      "title": "Бубњевић о РТС-у: Одговорност за манипулисање грађанима и финансијске малверзације",
+      "url": "https://www.rts.rs/vesti/podkast/6112286/bubnjevic-o-rts-u-odgovornost-za-manipulisanje-gradjanima-i-finansijske-malverzacije.html",
+      "date": "2026-12-24",
+      "datetime": "2026-12-24T06:15:12+00:00",
+      "time": "06:15",
+      "source": "RTS",
+      "category": "Корупција",
+      "summary": "",
+      "breaking": false,
+      "alert": true,
+      "priority": 90
+    },
+    {
       "id": "tok-trazio-skaj-poruke-slavise-kokeze-od-francuske-policije-",
       "title": "JTOK tražio „skaj“ poruke Slaviše Kokeze od francuske policije",
       "url": "https://www.krik.rs/jtok-trazio-skaj-poruke-slavise-kokeze-od-francuske-policije/",
@@ -349,20 +363,6 @@
       "breaking": false,
       "alert": true,
       "priority": 78
-    },
-    {
-      "id": "stvo-uhapseni-rukovodioci-milenijum-tima-i-denjub-riversajda",
-      "title": "Тужилаштво: ухапшени руководиоци „Миленијум тима” и „Денјуб риверсајда”",
-      "url": "https://www.politika.rs/scc/clanak/814051/tuzilastvo-uhapseni-rukovodioci-milenijum-tima-i-denjub-riversajda",
-      "date": "2026-12-23",
-      "datetime": "2026-12-23T21:55:00+00:00",
-      "time": "21:55",
-      "source": "Politika",
-      "category": "Тужилаштво",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 72
     },
     {
       "id": "api-bio-na-putu-da-uradi-nezamislivo-crvena-zvezda-partizan-",
@@ -428,34 +428,6 @@
       "datetime": "2026-12-23T20:28:26+00:00",
       "time": "20:28",
       "source": "Nova",
-      "category": "Полиција",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 70
-    },
-    {
-      "id": "g-sukoba-u-zvecanu-tuzilastvo-trazi-produzenje-pritvora-html",
-      "title": "Оптужница против Мирковића због сукоба у Звечану, тужилаштво тражи продужење притвора",
-      "url": "https://www.rts.rs/vesti/politika/6113240/optuznica-protiv-mirkovica-zbog-sukoba-u-zvecanu-tuzilastvo-trazi-produzenje-pritvora.html",
-      "date": "2026-12-23",
-      "datetime": "2026-12-23T17:18:48+00:00",
-      "time": "17:18",
-      "source": "RTS",
-      "category": "Полиција",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 70
-    },
-    {
-      "id": "233-mup-uhapsen-osumnjiceni-za-tesko-ubistvo-na-vracaru-html",
-      "title": "МУП: Ухапшен осумњичени за тешко убиство на Врачару",
-      "url": "https://www.rts.rs/vesti/hronika/6113233/mup-uhapsen-osumnjiceni-za-tesko-ubistvo-na-vracaru.html",
-      "date": "2026-12-23",
-      "datetime": "2026-12-23T17:00:50+00:00",
-      "time": "17:00",
-      "source": "RTS",
       "category": "Полиција",
       "summary": "",
       "breaking": false,
@@ -589,20 +561,6 @@
       "priority": 66
     },
     {
-      "id": "-pripadnika-kosovske-policije-zbog-napada-na-kfor-u-zvecanu-",
-      "title": "Podignuta optužnica protiv bivšeg pripadnika Kosovske policije zbog napada na KFOR u Zvečanu",
-      "url": "https://nova.rs/vesti/hronika/podignuta-optuznica-protiv-bivseg-pripadnika-kosovske-policije-zbog-napada-na-kfor-u-zvecanu/",
-      "date": "2026-12-23",
-      "datetime": "2026-12-23T18:27:19+00:00",
-      "time": "18:27",
-      "source": "Nova",
-      "category": "Тужилаштво",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 66
-    },
-    {
       "id": "13302-nis-tuzilastvo-optuzni-predlog-dragoslav-pavlovic-html",
       "title": "Оптужни предлог против градоначелника Ниша због сумње на извођење радова без дозволе Путева Србије",
       "url": "https://www.rts.rs/vesti/hronika/6113302/nis-tuzilastvo-optuzni-predlog-dragoslav-pavlovic.html",
@@ -699,6 +657,48 @@
       "breaking": false,
       "alert": false,
       "priority": 38
+    },
+    {
+      "id": "rupcije-eu-ne-treba-da-uslovljava-srbiju-spoljnom-politikom-",
+      "title": "Čupić: Prioritet su vladavina prava i borba protiv korupcije, EU ne treba da uslovljava Srbiju spoljnom politikom",
+      "url": "https://nova.rs/vesti/politika/cupic-prioritet-su-vladavina-prava-i-borba-protiv-korupcije-eu-ne-treba-da-uslovljava-srbiju-spoljnom-politikom/",
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T20:13:44+00:00",
+      "time": "20:13",
+      "source": "Nova",
+      "category": "Корупција",
+      "summary": "",
+      "breaking": false,
+      "alert": false,
+      "priority": 30
+    },
+    {
+      "id": "i-andric-birn-hapsenje-sapic-vucevic-borba-protiv-korupcije-",
+      "title": "Andrić: Hapšenja Šapića i Vučevića ne predstavljaju pravu borbu protiv korupcije - ona tek treba da počne",
+      "url": "https://n1info.rs/vesti/andric-birn-hapsenje-sapic-vucevic-borba-protiv-korupcije/",
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T19:05:43+00:00",
+      "time": "19:05",
+      "source": "N1",
+      "category": "Корупција",
+      "summary": "",
+      "breaking": false,
+      "alert": false,
+      "priority": 30
+    },
+    {
+      "id": "tika-257852-cupic-i-undp-o-jacanju-kapaciteta-skupstine-vest",
+      "title": "Čupić sa Jakupom Berišem o jačanju institucija i borbi protiv korupcije",
+      "url": "https://www.euronews.rs/srbija/politika/257852/cupic-i-undp-o-jacanju-kapaciteta-skupstine/vest",
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T12:41:00+00:00",
+      "time": "12:41",
+      "source": "Euronews Serbia",
+      "category": "Корупција",
+      "summary": "",
+      "breaking": false,
+      "alert": false,
+      "priority": 30
     }
   ],
   "all_sources": [
