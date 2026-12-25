@@ -1,5 +1,60 @@
 [
   {
+    "winner": "ORNAMENT-INVESTINZENJERING DOO",
+    "accepted": 39166666.67,
+    "lowest": 2658.0,
+    "difference": 39164008.67,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 105946267,
+    "file": "documents/105946267_odluka-trg marije trandafil.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 6900000.0,
+    "lowest": 2110.0,
+    "difference": 6897890.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 101289775,
+    "file": "documents/101289775_Odluka o dodeli.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 2078400.0,
+    "lowest": 2111.0,
+    "difference": 2076289.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 105195130,
+    "file": "documents/105195130_Odluka o dodeli ugovora.docx"
+  },
+  {
+    "winner": null,
+    "accepted": 800000.0,
+    "lowest": 1300.0,
+    "difference": 798700.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 114497632,
+    "file": "documents/114497632_Odluka o dodeli ugovora OPJN 22-26, overena.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 5000000.0,
+    "lowest": 12202.0,
+    "difference": 4987798.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 106954863,
+    "file": "documents/106954863_Odluka o dodeli ugovora.docx"
+  },
+  {
     "winner": null,
     "accepted": 302983.2,
     "lowest": 9202.0,
@@ -53,60 +108,5 @@
     "rejection_reasons": [],
     "id": 100008310,
     "file": "documents/100008310_Odluka o dodeli ugovora.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 46100.0,
-    "lowest": 12110.0,
-    "difference": 33990.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 100012105,
-    "file": "documents/100012105_odluka o dodeli ugovora.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 12202.0,
-    "lowest": 1202.0,
-    "difference": 11000.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 100007569,
-    "file": "documents/100007569_ODLUKA 274.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 67394.4,
-    "lowest": 1202.0,
-    "difference": 66192.4,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 100038783,
-    "file": "documents/100038783_odluka VR-JN-176-25-04-26-121.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 120000.0,
-    "lowest": 2202.0,
-    "difference": 117798.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 104754781,
-    "file": "documents/104754781_ODLUKA 703.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 1552332.0,
-    "lowest": 11202.0,
-    "difference": 1541130.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 100001693,
-    "file": "documents/100001693_Odluka o dodeli ugovora-vodomeri.pdf"
   }
 ]
