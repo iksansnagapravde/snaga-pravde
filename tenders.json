@@ -1,101 +1,112 @@
 [
   {
     "winner": null,
-    "accepted": 185700.0,
+    "accepted": 302983.2,
     "lowest": 9202.0,
-    "difference": 176498.0,
+    "difference": 293781.2,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 106777811,
-    "file": "documents/106777811_odluka VR-JN-22-26-4-3-26-120.pdf"
+    "id": 101822713,
+    "file": "documents/101822713_jn 125-15 odluka.pdf"
   },
   {
     "winner": null,
-    "accepted": 8000800.0,
-    "lowest": 4202.0,
-    "difference": 7996598.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 109048787,
-    "file": "documents/109048787_1557418-1-3100-0126-2026.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 4581600.0,
-    "lowest": 3193.0,
-    "difference": 4578407.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 102547430,
-    "file": "documents/102547430_Odluka o dodeli ugovora.docx"
-  },
-  {
-    "winner": null,
-    "accepted": 32350.0,
+    "accepted": 2998582.2,
     "lowest": 12202.0,
-    "difference": 20148.0,
+    "difference": 2986380.2,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 101822498,
-    "file": "documents/101822498_Odluka o dodeli ugovora.docx"
+    "id": 107545537,
+    "file": "documents/107545537_Odluka o dodeli ugovora sportski rekviziti - potpisana.pdf"
   },
   {
     "winner": null,
-    "accepted": 16370.0,
-    "lowest": 12202.0,
-    "difference": 4168.0,
+    "accepted": 53296272.0,
+    "lowest": 6036.0,
+    "difference": 53290236.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 100270693,
-    "file": "documents/100270693_Odluka o dodeli.docx"
+    "id": 104355010,
+    "file": "documents/104355010_Odluka o dodeli ugovora.docx"
   },
   {
     "winner": null,
-    "accepted": 16370.0,
-    "lowest": 12202.0,
-    "difference": 4168.0,
+    "accepted": 20120480.0,
+    "lowest": 11202.0,
+    "difference": 20109278.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 101743912,
-    "file": "documents/101743912_Odluka o dodeli.docx"
+    "id": 100412508,
+    "file": "documents/100412508_Odluka.pdf"
+  },
+  {
+    "winner": "RSD Ugovor se dodeljuje pr",
+    "accepted": 1750000.0,
+    "lowest": 2210.0,
+    "difference": 1747790.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 100008310,
+    "file": "documents/100008310_Odluka o dodeli ugovora.pdf"
   },
   {
     "winner": null,
-    "accepted": 16370.0,
-    "lowest": 12202.0,
-    "difference": 4168.0,
+    "accepted": 46100.0,
+    "lowest": 12110.0,
+    "difference": 33990.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 100256884,
-    "file": "documents/100256884_Odluka o dodeli.docx"
+    "id": 100012105,
+    "file": "documents/100012105_odluka o dodeli ugovora.pdf"
   },
   {
     "winner": null,
-    "accepted": 16370.0,
-    "lowest": 12202.0,
-    "difference": 4168.0,
+    "accepted": 12202.0,
+    "lowest": 1202.0,
+    "difference": 11000.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 100352764,
-    "file": "documents/100352764_Odluka o dodeli.docx"
+    "id": 100007569,
+    "file": "documents/100007569_ODLUKA 274.pdf"
   },
   {
     "winner": null,
-    "accepted": 16370.0,
-    "lowest": 12202.0,
-    "difference": 4168.0,
+    "accepted": 67394.4,
+    "lowest": 1202.0,
+    "difference": 66192.4,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 104774058,
-    "file": "documents/104774058_Odluka o dodeli.docx"
+    "id": 100038783,
+    "file": "documents/100038783_odluka VR-JN-176-25-04-26-121.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 120000.0,
+    "lowest": 2202.0,
+    "difference": 117798.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 104754781,
+    "file": "documents/104754781_ODLUKA 703.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 1552332.0,
+    "lowest": 11202.0,
+    "difference": 1541130.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 100001693,
+    "file": "documents/100001693_Odluka o dodeli ugovora-vodomeri.pdf"
   }
 ]
