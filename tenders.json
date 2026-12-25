@@ -1,6 +1,72 @@
 [
   {
     "winner": null,
+    "accepted": 986000.0,
+    "lowest": 1920.0,
+    "difference": 984080.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 101113312,
+    "file": "documents/101113312_JN 9 2026 partija  1 Odluka o dodeli ugovora Papirdol Sitan kancelarijski materijal pdf sa izvestajem.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 986496.0,
+    "lowest": 1110.0,
+    "difference": 985386.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 106406219,
+    "file": "documents/106406219_JN 9 2026 partija  2 Odluka o dodeli ugovora Mehanoprint  Fotokopir papir  pdf sa izvestajem.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 986000.0,
+    "lowest": 1002.0,
+    "difference": 984998.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 104276295,
+    "file": "documents/104276295_JN 9 2026 partija  4 Odluka o dodeli ugovora Vintec toneri za stampace  pdf sa izvestajem.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 986000.0,
+    "lowest": 1920.0,
+    "difference": 984080.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 100617809,
+    "file": "documents/100617809_JN 9 2026 partija  5 Odluka o dodeli ugovora Metreco, Termorolne pdf sa izvestajem.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 286000.0,
+    "lowest": 1002.0,
+    "difference": 284998.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 103746321,
+    "file": "documents/103746321_JN 9 2026 partija  6 Odluka o dodeli ugovora Jerkovic stampani obrasci   pdf sa izvestajem (1).pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 2980000.0,
+    "lowest": 4114.0,
+    "difference": 2975886.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 112330029,
+    "file": "documents/112330029_Odluka o dodeli ugovora.docx"
+  },
+  {
+    "winner": null,
     "accepted": 5576448.0,
     "lowest": 11110.0,
     "difference": 5565338.0,
@@ -31,82 +97,5 @@
     "rejection_reasons": [],
     "id": 101401234,
     "file": "documents/101401234_Odluka o dodeli ugovora.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 430182.0,
-    "lowest": 12202.0,
-    "difference": 417980.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 107427806,
-    "file": "documents/107427806_Odluka o dodeli ugovora.docx"
-  },
-  {
-    "winner": null,
-    "accepted": 96236.86,
-    "lowest": 12202.0,
-    "difference": 84034.86,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 103461842,
-    "file": "documents/103461842_Odluka o dodeli ugovora.docx"
-  },
-  {
-    "winner": null,
-    "accepted": 5156000.0,
-    "lowest": 12202.0,
-    "difference": 5143798.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 106954871,
-    "file": "documents/106954871_Odluka o dodeli part.1 i 6.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 5156000.0,
-    "lowest": 12202.0,
-    "difference": 5143798.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 100725925,
-    "file": "documents/100725925_Odluka o dodeli part.1 i 6.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 480000.0,
-    "lowest": 1210.0,
-    "difference": 478790.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 101663283,
-    "file": "documents/101663283_odluka o dodeli_0001.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 11324045.0,
-    "lowest": 2202.0,
-    "difference": 11321843.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 100048422,
-    "file": "documents/100048422_Odluka o izdavanju narudžbenice 112U24 - 96.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 18000000.0,
-    "lowest": 11120.0,
-    "difference": 17988880.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 103605787,
-    "file": "documents/103605787_Odluka o dodeli ugovora.docx"
   }
 ]
