@@ -1,5 +1,16 @@
 [
   {
+    "winner": null,
+    "accepted": 1171200.0,
+    "lowest": 2214.0,
+    "difference": 1168986.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 108459623,
+    "file": "documents/108459623_RB 0012-2026 Odluka o dodeli ugovora potpisano.pdf"
+  },
+  {
     "winner": "ORNAMENT-INVESTINZENJERING DOO",
     "accepted": 39166666.67,
     "lowest": 2658.0,
@@ -97,16 +108,5 @@
     "rejection_reasons": [],
     "id": 100412508,
     "file": "documents/100412508_Odluka.pdf"
-  },
-  {
-    "winner": "RSD Ugovor se dodeljuje pr",
-    "accepted": 1750000.0,
-    "lowest": 2210.0,
-    "difference": 1747790.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 100008310,
-    "file": "documents/100008310_Odluka o dodeli ugovora.pdf"
   }
 ]
