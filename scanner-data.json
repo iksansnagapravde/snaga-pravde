@@ -211,34 +211,6 @@
       "priority": 92
     },
     {
-      "id": "zene-kod-vlasotinca-dragicu-muz-ubio-u-dvoristu-kuce-r4lrywd",
-      "title": "\"Moja majka je ubijena, zaklao ju je njen suprug!\" Potresna poruka sina ubijene žene kod Vlasotinca: Dragicu muž nožem izbo u dvorištu porodične kuće",
-      "url": "https://www.blic.rs/vesti/hronika/potresna-poruka-sina-ubijene-zene-kod-vlasotinca-dragicu-muz-ubio-u-dvoristu-kuce/r4lrywd",
-      "date": "2026-12-26",
-      "datetime": "2026-12-26T17:01:50+00:00",
-      "time": "17:01",
-      "source": "Blic",
-      "category": "Хапшења",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 92
-    },
-    {
-      "id": "203585-uhapseni-direktor-sc-vrnjacka-banja-i-njegov-pomocnik",
-      "title": "UHAPŠENI DIREKTOR SC VRNJAČKA BANJA I NJEGOV POMOĆNIK Evo šta im se stavlja na teret",
-      "url": "https://www.kurir.rs/crna-hronika/10203585/uhapseni-direktor-sc-vrnjacka-banja-i-njegov-pomocnik",
-      "date": "2026-12-26",
-      "datetime": "2026-12-26T16:34:41+00:00",
-      "time": "16:34",
-      "source": "Kurir",
-      "category": "Хапшења",
-      "summary": "",
-      "breaking": false,
-      "alert": true,
-      "priority": 92
-    },
-    {
       "id": "banja-i-njegov-pomocnik-zbog-potpisivanja-fiktivnih-ugovora-",
       "title": "Uhapšeni direktor SC Vrnjačka Banja i njegov pomoćnik zbog potpisivanja fiktivnih ugovora",
       "url": "https://n1info.rs/vesti/uhapseni-direktor-sc-vrnjacka-banja-i-njegov-pomocnik-zbog-potpisivanja-fiktivnih-ugovora/",
@@ -447,6 +419,20 @@
       "breaking": false,
       "alert": true,
       "priority": 72
+    },
+    {
+      "id": "97-falsifikovani-pasos-i-vozacka-dozvola-otkriveni-na-bozaju",
+      "title": "DVOJICA MUŠKARACA UHAPŠENA NA BOŽAJU: Granična policija otkrila falsifikovani pasoš Kuvajta i vozačku dozvolu Ukrajine",
+      "url": "https://www.kurir.rs/region/crna-gora/10203597/falsifikovani-pasos-i-vozacka-dozvola-otkriveni-na-bozaju",
+      "date": "2026-12-26",
+      "datetime": "2026-12-26T23:41:00+00:00",
+      "time": "23:41",
+      "source": "Kurir",
+      "category": "Полиција",
+      "summary": "",
+      "breaking": false,
+      "alert": true,
+      "priority": 70
     },
     {
       "id": "a-6115727-mup-hapsenje-nis-kraljevo-pozar-droga-pistolj-html",
@@ -694,6 +680,20 @@
       "datetime": "2026-12-25T06:46:00+00:00",
       "time": "06:46",
       "source": "Euronews Serbia",
+      "category": "Тужилаштво",
+      "summary": "",
+      "breaking": false,
+      "alert": true,
+      "priority": 66
+    },
+    {
+      "id": "e-dokaza-i-mucenje-tuzilastvo-trazi-tri-i-po-godine-zatvora-",
+      "title": "Marko Kričak optužen za prikrivanje dokaza i mučenje, tužilaštvo traži tri i po godine zatvora",
+      "url": "https://www.krik.rs/marko-kricak-optuzen-za-prikrivanje-dokaza-i-mucenje-tuzilastvo-trazi-tri-i-po-godine-zatvora/",
+      "date": "2026-12-24",
+      "datetime": "2026-12-24T15:28:06+00:00",
+      "time": "15:28",
+      "source": "KRIK",
       "category": "Тужилаштво",
       "summary": "",
       "breaking": false,
