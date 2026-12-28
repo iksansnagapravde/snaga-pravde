@@ -1,101 +1,112 @@
 [
   {
     "winner": null,
-    "accepted": 19200.0,
-    "lowest": 1202.0,
-    "difference": 17998.0,
+    "accepted": 5000000.0,
+    "lowest": 4112.0,
+    "difference": 4995888.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 168112,
-    "file": "documents/168112_836 O-195.pdf"
+    "id": 100426376,
+    "file": "documents/100426376_1566754-1-3100-0514-2026.pdf"
   },
   {
     "winner": null,
-    "accepted": 40000000.0,
-    "lowest": 12202.0,
-    "difference": 39987798.0,
+    "accepted": 3024000.0,
+    "lowest": 6080.0,
+    "difference": 3017920.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 100892724,
-    "file": "documents/100892724_Odluka o dodeli ugovora.docx"
+    "id": 100008310,
+    "file": "documents/100008310_Odluku o dodeli ugovora.pdf"
   },
   {
     "winner": null,
-    "accepted": 12202.0,
-    "lowest": 1202.0,
-    "difference": 11000.0,
+    "accepted": 3024000.0,
+    "lowest": 6080.0,
+    "difference": 3017920.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 168016,
-    "file": "documents/168016_833 O-195.pdf"
+    "id": 100279539,
+    "file": "documents/100279539_Odluku o dodeli ugovora.pdf"
   },
   {
     "winner": null,
-    "accepted": 112545.0,
-    "lowest": 1202.0,
-    "difference": 111343.0,
+    "accepted": 3024000.0,
+    "lowest": 6080.0,
+    "difference": 3017920.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 168091,
-    "file": "documents/168091_832 O-195.pdf"
+    "id": 101736840,
+    "file": "documents/101736840_Odluku o dodeli ugovora.pdf"
   },
   {
     "winner": null,
-    "accepted": 159935000.0,
-    "lowest": 5202.0,
-    "difference": 159929798.0,
+    "accepted": 3024000.0,
+    "lowest": 6080.0,
+    "difference": 3017920.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 101734199,
-    "file": "documents/101734199_IMG_20261228_0002.pdf"
+    "id": 101692167,
+    "file": "documents/101692167_Odluku o dodeli ugovora.pdf"
   },
   {
     "winner": null,
-    "accepted": 12202.0,
-    "lowest": 1162.0,
-    "difference": 11040.0,
+    "accepted": 130000.0,
+    "lowest": 6224.0,
+    "difference": 123776.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 168128,
-    "file": "documents/168128_844 O-195.pdf"
+    "id": 101895156,
+    "file": "documents/101895156_Odluka o dodeli ugovora.docx"
   },
   {
     "winner": null,
-    "accepted": 59754.0,
-    "lowest": 1202.0,
-    "difference": 58552.0,
+    "accepted": 3671820.0,
+    "lowest": 5110.0,
+    "difference": 3666710.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 168211,
-    "file": "documents/168211_851 O-195.pdf"
+    "id": 112523287,
+    "file": "documents/112523287_Odluka o dodeli ugovora.docx"
+  },
+  {
+    "winner": "BIROGRAF COMP DOO",
+    "accepted": 1772000.0,
+    "lowest": 1110.0,
+    "difference": 1770890.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 107955264,
+    "file": "documents/107955264_Odluka o dodeli ugovora.pdf"
   },
   {
     "winner": null,
-    "accepted": 213600.0,
-    "lowest": 1202.0,
-    "difference": 212398.0,
+    "accepted": 6775000.0,
+    "lowest": 1210.0,
+    "difference": 6773790.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 168092,
-    "file": "documents/168092_28 O-61.pdf"
+    "id": 101822498,
+    "file": "documents/101822498_07 Odluka o dodeli ugovora - 27-23-2026.pdf"
   },
   {
     "winner": null,
-    "accepted": 3000000.0,
-    "lowest": 12202.0,
-    "difference": 2987798.0,
+    "accepted": 6775000.0,
+    "lowest": 1210.0,
+    "difference": 6773790.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 100403159,
-    "file": "documents/100403159_Odluka o dodeli ugovora.docx"
+    "id": 107392312,
+    "file": "documents/107392312_07 Odluka o dodeli ugovora - 27-23-2026.pdf"
   }
 ]
