@@ -1,6 +1,28 @@
 [
   {
     "winner": null,
+    "accepted": 3568320.0,
+    "lowest": 3312.0,
+    "difference": 3565008.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 112994946,
+    "file": "documents/112994946_Odluka o dodeli ugovora.docx"
+  },
+  {
+    "winner": null,
+    "accepted": 3200000.0,
+    "lowest": 12202.0,
+    "difference": 3187798.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 109012058,
+    "file": "documents/109012058_Odluka o dodeli ugovora.docx"
+  },
+  {
+    "winner": null,
     "accepted": 5000000.0,
     "lowest": 7210.0,
     "difference": 4992790.0,
