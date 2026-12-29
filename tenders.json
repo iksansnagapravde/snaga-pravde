@@ -1,112 +1,79 @@
 [
   {
     "winner": null,
-    "accepted": 1350000.0,
+    "accepted": 8526706.0,
+    "lowest": 2600.0,
+    "difference": 8524106.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 106772729,
+    "file": "documents/106772729_pdf odluka o dodeli ugovora.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 1406217.6,
     "lowest": 12202.0,
-    "difference": 1337798.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 112993648,
-    "file": "documents/112993648_Odluka o dodeli ugovora.docx"
-  },
-  {
-    "winner": null,
-    "accepted": 5000000.0,
-    "lowest": 4112.0,
-    "difference": 4995888.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 100426376,
-    "file": "documents/100426376_1566754-1-3100-0514-2026.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 3024000.0,
-    "lowest": 6080.0,
-    "difference": 3017920.0,
+    "difference": 1394015.6,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
     "id": 100008310,
-    "file": "documents/100008310_Odluku o dodeli ugovora.pdf"
+    "file": "documents/100008310_Odluka o dodeli ugovora.docx"
+  },
+  {
+    "winner": "AGENCIJA ZA PR",
+    "accepted": 3450000.0,
+    "lowest": 2981.73,
+    "difference": 3447018.27,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 104282760,
+    "file": "documents/104282760_8. Odluka o dodeli ugovora 130-26.pdf"
   },
   {
     "winner": null,
-    "accepted": 3024000.0,
-    "lowest": 6080.0,
-    "difference": 3017920.0,
+    "accepted": 740000.0,
+    "lowest": 12202.0,
+    "difference": 727798.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 100279539,
-    "file": "documents/100279539_Odluku o dodeli ugovora.pdf"
+    "id": 104633130,
+    "file": "documents/104633130_Odluka o dodeli ugovora.docx"
   },
   {
     "winner": null,
-    "accepted": 3024000.0,
-    "lowest": 6080.0,
-    "difference": 3017920.0,
+    "accepted": 100000000.0,
+    "lowest": 7000.0,
+    "difference": 99993000.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 101736840,
-    "file": "documents/101736840_Odluku o dodeli ugovora.pdf"
+    "id": 100038783,
+    "file": "documents/100038783_Odluka.pdf"
   },
   {
     "winner": null,
-    "accepted": 3024000.0,
-    "lowest": 6080.0,
-    "difference": 3017920.0,
+    "accepted": 80920.0,
+    "lowest": 9920.0,
+    "difference": 71000.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 101692167,
-    "file": "documents/101692167_Odluku o dodeli ugovora.pdf"
+    "id": 100000266,
+    "file": "documents/100000266_Odluka o dodeli ugovora.pdf"
   },
   {
     "winner": null,
-    "accepted": 130000.0,
-    "lowest": 6224.0,
-    "difference": 123776.0,
+    "accepted": 578460.0,
+    "lowest": 1202.0,
+    "difference": 577258.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 101895156,
-    "file": "documents/101895156_Odluka o dodeli ugovora.docx"
-  },
-  {
-    "winner": null,
-    "accepted": 3671820.0,
-    "lowest": 5110.0,
-    "difference": 3666710.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 112523287,
-    "file": "documents/112523287_Odluka o dodeli ugovora.docx"
-  },
-  {
-    "winner": "BIROGRAF COMP DOO",
-    "accepted": 1772000.0,
-    "lowest": 1110.0,
-    "difference": 1770890.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 107955264,
-    "file": "documents/107955264_Odluka o dodeli ugovora.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 6775000.0,
-    "lowest": 1210.0,
-    "difference": 6773790.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 101822498,
-    "file": "documents/101822498_07 Odluka o dodeli ugovora - 27-23-2026.pdf"
+    "id": 101065174,
+    "file": "documents/101065174_Odluka.pdf"
   }
 ]
