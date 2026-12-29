@@ -1,79 +1,68 @@
 [
   {
     "winner": null,
-    "accepted": 8526706.0,
-    "lowest": 2600.0,
-    "difference": 8524106.0,
+    "accepted": 5000000.0,
+    "lowest": 7210.0,
+    "difference": 4992790.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 106772729,
-    "file": "documents/106772729_pdf odluka o dodeli ugovora.pdf"
+    "id": 115167378,
+    "file": "documents/115167378_ODLUKA O DODELI UGOVORA KOMBI EPIC.pdf"
   },
   {
     "winner": null,
-    "accepted": 1406217.6,
+    "accepted": 1251000.0,
+    "lowest": 1002.0,
+    "difference": 1249998.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 109470003,
+    "file": "documents/109470003_Odluka o dodeli ugovora po partijama 223-26.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 1251000.0,
+    "lowest": 1002.0,
+    "difference": 1249998.0,
+    "status": "SUMNJIVO",
+    "suspicious": true,
+    "rejection_reasons": [],
+    "id": 106895232,
+    "file": "documents/106895232_Odluka o dodeli ugovora po partijama 223-26.pdf"
+  },
+  {
+    "winner": null,
+    "accepted": 141600.0,
     "lowest": 12202.0,
-    "difference": 1394015.6,
+    "difference": 129398.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 100008310,
-    "file": "documents/100008310_Odluka o dodeli ugovora.docx"
-  },
-  {
-    "winner": "AGENCIJA ZA PR",
-    "accepted": 3450000.0,
-    "lowest": 2981.73,
-    "difference": 3447018.27,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 104282760,
-    "file": "documents/104282760_8. Odluka o dodeli ugovora 130-26.pdf"
+    "id": 100126252,
+    "file": "documents/100126252_Odluka o dodeli ugovora 215-26.pdf"
   },
   {
     "winner": null,
-    "accepted": 740000.0,
-    "lowest": 12202.0,
-    "difference": 727798.0,
+    "accepted": 19600000.0,
+    "lowest": 2202.0,
+    "difference": 19597798.0,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
-    "id": 104633130,
-    "file": "documents/104633130_Odluka o dodeli ugovora.docx"
+    "id": 100376130,
+    "file": "documents/100376130_Odluka o dodeli ugovora 1682-2026.pdf"
   },
   {
     "winner": null,
-    "accepted": 100000000.0,
-    "lowest": 7000.0,
-    "difference": 99993000.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 100038783,
-    "file": "documents/100038783_Odluka.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 80920.0,
-    "lowest": 9920.0,
-    "difference": 71000.0,
+    "accepted": 50110.0,
+    "lowest": 1251.6,
+    "difference": 48858.4,
     "status": "SUMNJIVO",
     "suspicious": true,
     "rejection_reasons": [],
     "id": 100000266,
-    "file": "documents/100000266_Odluka o dodeli ugovora.pdf"
-  },
-  {
-    "winner": null,
-    "accepted": 578460.0,
-    "lowest": 1202.0,
-    "difference": 577258.0,
-    "status": "SUMNJIVO",
-    "suspicious": true,
-    "rejection_reasons": [],
-    "id": 101065174,
-    "file": "documents/101065174_Odluka.pdf"
+    "file": "documents/100000266_odluka od dodeli PHOENIH PHARMA DOO.pdf"
   }
 ]
